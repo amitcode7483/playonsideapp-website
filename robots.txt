@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /join/
+Disallow: /get/
+
+Sitemap: https://playonsideapp.com/sitemap.xml
