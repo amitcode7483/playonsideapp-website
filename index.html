@@ -479,7 +479,7 @@
 <body>
   <nav class="nav" aria-label="Sections">
     <div class="wrap">
-      <div class="links"><a href="#watch">Watch</a><a href="#features">Features</a><a href="#forall">Who it's for</a><a href="#story">Our story</a><a href="/help/">Help</a></div>
+      <div class="links"><a href="#watch">Watch</a><a href="#features">Features</a><a href="#forall">Who it's for</a><a href="#clubs">Clubs</a><a href="#story">Our story</a><a href="/help/">Help</a></div>
       <a class="get" href="#get">Get the app</a>
     </div>
   </nav>
@@ -631,6 +631,57 @@
           <li><div class="em">🎓</div><h3>Coaches and trainers</h3><p>Open your class to everyone nearby. People sign up straight away, and you see who's coming. Free to list: in the app, Me → Become a coach.</p></li>
           <li><div class="em">👋☕🌳</div><h3>Social meet-ups</h3><p>Not here to compete? Meet the same friendly faces every week: a park catch-up, a walk and talk, coffee or a BBQ. No levels, no scores. Someone saves you a seat.</p></li>
         </ul>
+      </div>
+    </section>
+
+    <section class="clubs" id="clubs" aria-labelledby="clubs-h">
+      <style>
+        section.clubs { background: var(--chalk); border-bottom: 3px solid var(--navy); padding: 56px 0; }
+        .clubs .kick { color: var(--turf); }
+        .clubs .head h2 { font-size: clamp(34px, 4.4vw, 54px); text-wrap: balance; }
+        .clubs .head p { max-width: 640px; }
+        .clubs .cgrid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 28px; align-items: start; margin-top: 24px; }
+        .clubs .cl { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+        .clubs .cl li { background: var(--paper); border: 2px solid var(--navy); box-shadow: 5px 5px 0 var(--navy); border-radius: 18px; padding: 18px; min-width: 0; }
+        .clubs .cl h3 { margin: 0 0 6px; font-size: 19px; color: var(--navy); }
+        .clubs .cl p { margin: 0; color: var(--muted); line-height: 1.5; font-size: 15px; }
+        .clubs .cphones { min-width: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+        .clubs .cphones .ph { margin: 0; border: 3px solid var(--navy); border-radius: 22px; overflow: hidden; box-shadow: 6px 6px 0 var(--navy); background: var(--paper); }
+        .clubs .cphones img { display: block; width: 100%; height: auto; }
+        .clubs .cphones .cap { font-size: 12.5px; font-weight: 700; color: var(--navy); padding: 8px 10px; border-top: 2px solid var(--navy); text-align: center; }
+        .clubs .cta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 24px; }
+        .clubs .cta a.watch { display: inline-flex; align-items: center; gap: 8px; background: var(--turf); color: #fff; font-weight: 800; text-decoration: none; padding: 14px 20px; border-radius: 14px; border: 2px solid var(--navy); box-shadow: 4px 4px 0 var(--navy); }
+        .clubs .cta span { color: var(--muted); font-size: 15px; }
+        .clubs .note { margin-top: 14px; color: var(--muted); font-size: 14px; }
+        @media (max-width: 960px) { .clubs .cgrid { grid-template-columns: 1fr; } }
+        @media (max-width: 560px) { .clubs .cl { grid-template-columns: 1fr; } .clubs .cphones { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } .clubs .cphones .cap { font-size: 11px; padding: 6px; } section.clubs { padding: 40px 0; } }
+      </style>
+      <div class="wrap">
+        <div class="head" style="margin-bottom:0">
+          <span class="kick">New · For clubs</span>
+          <h2 id="clubs-h">Run your whole club in one app</h2>
+          <p>Every team, the committee, the season fees and the kit bag, in one place. No more spreadsheet, no more chasing, no more 200-message group chat.</p>
+        </div>
+        <div class="cgrid">
+          <ul class="cl">
+            <li><h3>📣 Announcements</h3><p>Only the committee posts, so club news never gets buried. Add a poll for training night or the AGM date.</p></li>
+            <li><h3>🏏 All your teams</h3><p>1st XI, 2nds, the social side, any sport. Members join a team straight away, and past seasons stay on record.</p></li>
+            <li><h3>🧑‍💼 Committee</h3><p>President, Secretary, Treasurer, Captain. Everyone can see who looks after what.</p></li>
+            <li><h3>💵 Season fees &amp; money</h3><p>Tick who's paid and remind the rest. See money in, out and left, and share a PDF report with your club logo before the meeting.</p></li>
+            <li><h3>🎒 Club gear</h3><p>Kit bag, scorebook, scoring iPad: everyone can see who has it. "I've got it" is one tap.</p></li>
+            <li><h3>💬 Share it anywhere</h3><p>Send an announcement or the money report to WhatsApp or email, for committee members who are at work.</p></li>
+          </ul>
+          <div class="cphones">
+            <div class="ph"><img src="/media/app/club.jpg" width="780" height="1688" decoding="async" alt="A club page: announcements, three teams and an invite button" /><div class="cap">Teams &amp; news</div></div>
+            <div class="ph"><img src="/media/app/club-gear.jpg" width="780" height="1688" decoding="async" alt="The committee with titles, club money and who has the club gear" /><div class="cap">Committee &amp; gear</div></div>
+            <div class="ph"><img src="/media/app/club-money.jpg" width="780" height="1688" decoding="async" alt="Club money: money in, out and left, and the season fee with who hasn't paid yet" /><div class="cap">Fees &amp; money</div></div>
+          </div>
+        </div>
+        <div class="cta">
+          <a class="watch" href="https://youtu.be/CwkR3nnVlTg" target="_blank" rel="noopener">▶ Watch the club tour</a>
+          <span>Free for clubs. In the app: Circles → Start a club.</span>
+        </div>
+        <p class="note">Play Onside only tracks money. It never takes or moves it: fees are still paid through PlayHQ, cash or bank transfer. Accounts are for adults only; junior teams run through parents and coaches.</p>
       </div>
     </section>
 
