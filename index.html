@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Play Onside: find people to play sport with, plan games and split costs</title>
+  <title>Play Onside: chat, plan and play with your crew, and run your club</title>
   <link rel="canonical" href="https://playonsideapp.com/" />
   <meta property="og:url" content="https://playonsideapp.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://playonsideapp.com/og-image.jpg" />
   <meta property="og:site_name" content="Play Onside" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="description" content="Free on iPhone and Android. Play Onside helps you find people to play with, plan games with your circle, and see who's really coming: cricket, badminton, tennis, table tennis, football, golf and bowling, plus gym, running, yoga and social meet-ups. Away dates, match fees, live On my way and shot guides. Out now in Australia, New Zealand, India and the US." />
+  <meta name="description" content="Free on iPhone and Android. Play Onside is your crew's chat with the game plan built in: see who's really coming, play chess, hand cricket and more in the chat, and run your whole club (fees, money, club shop, coaching). For cricket, badminton, tennis, table tennis, football, golf and bowling, plus gym, running, yoga and social meet-ups. Away dates, match fees, live On my way and shot guides. Out now in Australia, New Zealand, India and the US." />
   <meta name="keywords" content="sports app, find players near me, find people to play sport with, cricket team app, box cricket, turf cricket, badminton partner, tennis partner, table tennis, football, social sport, plan games, split costs, team availability, WhatsApp group alternative, sports club app, coaching classes, Play Onside" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "Play Onside", "url": "https://playonsideapp.com", "logo": "https://playonsideapp.com/apple-touch-icon.png", "sameAs": ["https://www.instagram.com/playonsideapp/"]}, {"@type": "MobileApplication", "name": "Play Onside", "operatingSystem": "iOS, Android", "applicationCategory": "SportsApplication", "url": "https://playonsideapp.com", "description": "Find people to play sport with, plan games with your group, see who's really coming and split the cost. Cricket, badminton, tennis, table tennis, football and more.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "AUD"}, "installUrl": ["https://apps.apple.com/app/play-onside/id6830015365", "https://play.google.com/store/apps/details?id=com.playonsideapp.app"]}]}</script>
   <meta property="og:title" content="Play Onside" />
-  <meta property="og:description" content="Find your people and turn up together: sport, gym, classes or a coffee in the park." />
+  <meta property="og:description" content="Chat, plan and play: your crew's chat with the game plan and games built in, and your whole club in one app." />
   <meta name="theme-color" content="#2E7D4F" />
   <link rel="icon" href="favicon.ico" sizes="48x48" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -479,7 +479,7 @@
 <body>
   <nav class="nav" aria-label="Sections">
     <div class="wrap">
-      <div class="links"><a href="#watch">Watch</a><a href="#features">Features</a><a href="#forall">Who it's for</a><a href="#clubs">Clubs</a><a href="#story">Our story</a><a href="/help/">Help</a></div>
+      <div class="links"><a href="#watch">Watch</a><a href="#play">Chat &amp; play</a><a href="#features">Features</a><a href="#forall">Who it's for</a><a href="#clubs">Clubs</a><a href="#story">Our story</a><a href="/help/">Help</a></div>
       <a class="get" href="#get">Get the app</a>
     </div>
   </nav>
@@ -497,8 +497,8 @@
     <div class="wrap hero">
       <div>
         <span class="eyebrow-pill">Free · iPhone &amp; Android · Made in Sydney</span>
-        <h1 id="hero-h">Find your <em>people</em>. Turn up together.</h1>
-        <p class="lead" id="hero-lead">Sport, gym, classes or a coffee in the park: find people near you, plan it in one place, and know who's really coming.</p>
+        <h1 id="hero-h">Chat. Plan. <em>Play.</em></h1>
+        <p class="lead" id="hero-lead">Your crew's chat with the game plan built in. See who's really coming, play chess or hand cricket between messages, and run your whole club in the same app.</p>
         <ul class="hero-sports" aria-label="Sports in Play Onside">
           <li><a href="#sports-h" data-sport="Cricket">🏏 Cricket</a></li><li><a href="#sports-h" data-sport="Badminton">🏸 Badminton</a></li><li><a href="#sports-h" data-sport="Tennis">🎾 Tennis</a></li>
           <li><a href="#sports-h" data-sport="Football">⚽ Football</a></li><li><a href="#sports-h" data-sport="Golf">⛳ Golf</a></li><li><a href="#sports-h" data-sport="Bowling">🎳 Bowling</a></li><li><a href="#sports-h" data-sport="Table tennis">🏓 Table tennis</a></li>
@@ -568,6 +568,39 @@
   </div>
 
   <main>
+    <section class="cplay" id="play" aria-labelledby="play-h">
+      <style>
+        section.cplay { background: var(--paper); border-top: 3px solid var(--navy); border-bottom: 3px solid var(--navy); padding: 56px 0; }
+        .cplay .kick { color: var(--turf); }
+        .cplay .head h2 { font-size: clamp(34px, 4.4vw, 54px); text-wrap: balance; }
+        .cplay .head p { max-width: 680px; }
+        .cplay .pp { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin-top: 26px; }
+        .cplay .pp figure { margin: 0; min-width: 0; }
+        .cplay .pp .ph { border: 3px solid var(--navy); border-radius: 22px; overflow: hidden; box-shadow: 6px 6px 0 var(--navy); background: #fff; }
+        .cplay .pp img { display: block; width: 100%; height: auto; }
+        .cplay .pp figcaption { margin-top: 12px; }
+        .cplay .pp figcaption b { display: block; font-size: 18px; color: var(--navy); }
+        .cplay .pp figcaption span { color: var(--muted); font-size: 15px; line-height: 1.45; }
+        .cplay .games { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; padding: 0; list-style: none; }
+        .cplay .games li { border: 2px solid var(--navy); border-radius: 999px; padding: 6px 12px; font-weight: 700; font-size: 14px; background: var(--chalk); }
+        @media (max-width: 960px) { .cplay .pp { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+      </style>
+      <div class="wrap">
+        <div class="head" style="margin-bottom:0">
+          <span class="kick">New · Chat &amp; play</span>
+          <h2 id="play-h">The group chat, with games in it</h2>
+          <p>Waiting for Saturday? Challenge your crew in the chat: one move at a time, whenever you've got a minute. Every win counts on your crew's table and your player card.</p>
+        </div>
+        <ul class="games"><li>🏏 Hand cricket</li><li>♟️ Chess</li><li>🔴 Four in a row</li><li>⭕ Tic-tac-toe</li><li>✊ Rock paper scissors</li><li>🔢 Guess the number</li><li>🃏 21</li><li>🧠 Memory</li></ul>
+        <div class="pp">
+          <figure><div class="ph"><img src="/media/app/play-chess.jpg" width="780" height="1688" loading="lazy" decoding="async" alt="Chess in the chat" /></div><figcaption><b>♟️ Chess, no clock</b><span>Make your move, get on with your day. Three days per move.</span></figcaption></figure>
+          <figure><div class="ph"><img src="/media/app/play-four.jpg" width="780" height="1688" loading="lazy" decoding="async" alt="Four in a row in the chat" /></div><figcaption><b>🔴 Quick ones too</b><span>Four in a row, hand cricket, 21: a game in a tea break.</span></figcaption></figure>
+          <figure><div class="ph"><img src="/media/app/play-table.jpg" width="780" height="1688" loading="lazy" decoding="async" alt="The crew's table" /></div><figcaption><b>🏆 Your crew's table</b><span>Who's winning, win rates and a crown for the best at each game.</span></figcaption></figure>
+          <figure><div class="ph"><img src="/media/app/play-card.jpg" width="780" height="1688" loading="lazy" decoding="async" alt="A player card in the chat" /></div><figcaption><b>🪪 Your player card</b><span>Games, turn-ups and wins in one card. Share it in any chat.</span></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
     <section class="reels" id="watch" aria-labelledby="reels-h">
       <style>
         .reels .rgrid { display:grid; gap:18px; grid-template-columns: repeat(4, minmax(0,1fr)); margin-top:24px; }
@@ -640,12 +673,12 @@
         .clubs .kick { color: var(--turf); }
         .clubs .head h2 { font-size: clamp(34px, 4.4vw, 54px); text-wrap: balance; }
         .clubs .head p { max-width: 640px; }
-        .clubs .cgrid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 28px; align-items: start; margin-top: 24px; }
-        .clubs .cl { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+        .clubs .cgrid { display: block; margin-top: 24px; }
+        .clubs .cl { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; } @media (max-width: 960px) { .clubs .cl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
         .clubs .cl li { background: var(--paper); border: 2px solid var(--navy); box-shadow: 5px 5px 0 var(--navy); border-radius: 18px; padding: 18px; min-width: 0; }
         .clubs .cl h3 { margin: 0 0 6px; font-size: 19px; color: var(--navy); }
         .clubs .cl p { margin: 0; color: var(--muted); line-height: 1.5; font-size: 15px; }
-        .clubs .cphones { min-width: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+        .clubs .cphones { min-width: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
         .clubs .cphones .ph { margin: 0; border: 3px solid var(--navy); border-radius: 22px; overflow: hidden; box-shadow: 6px 6px 0 var(--navy); background: var(--paper); }
         .clubs .cphones img { display: block; width: 100%; height: auto; }
         .clubs .cphones .cap { font-size: 12.5px; font-weight: 700; color: var(--navy); padding: 8px 10px; border-top: 2px solid var(--navy); text-align: center; }
@@ -660,7 +693,7 @@
         <div class="head" style="margin-bottom:0">
           <span class="kick">New · For clubs</span>
           <h2 id="clubs-h">Run your whole club in one app</h2>
-          <p>Every team, the committee, the season fees and the kit bag, in one place. No more spreadsheet, no more chasing, no more 200-message group chat.</p>
+          <p>Every team, the committee, the season fees, the club shop and the coaching, in one place. No more spreadsheet, no more chasing, no more 200-message group chat.</p>
         </div>
         <div class="cgrid">
           <ul class="cl">
@@ -669,12 +702,15 @@
             <li><h3>🧑‍💼 Committee</h3><p>President, Secretary, Treasurer, Captain. Everyone can see who looks after what.</p></li>
             <li><h3>💵 Season fees &amp; money</h3><p>Tick who's paid and remind the rest. See money in, out and left, and share a PDF report with your club logo before the meeting.</p></li>
             <li><h3>🎒 Club gear</h3><p>Kit bag, scorebook, scoring iPad: everyone can see who has it. "I've got it" is one tap.</p></li>
+            <li><h3>🛍️ Club shop <small style="font-size:12px;background:var(--turf);color:#fff;border-radius:999px;padding:2px 8px;vertical-align:middle">New</small></h3><p>List the kit, players order with size and name on the back, and the supplier list builds itself. One tap tells everyone it's ready.</p></li>
+            <li><h3>🧑‍🏫 Coaching <small style="font-size:12px;background:var(--turf);color:#fff;border-radius:999px;padding:2px 8px;vertical-align:middle">New</small></h3><p>Tips in the chat, training plans, effort stars and badges, and private one-to-one notes.</p></li>
             <li><h3>💬 Share it anywhere</h3><p>Send an announcement or the money report to WhatsApp or email, for committee members who are at work.</p></li>
           </ul>
           <div class="cphones">
             <div class="ph"><img src="/media/app/club.jpg" width="780" height="1688" decoding="async" alt="A club page: announcements, three teams and an invite button" /><div class="cap">Teams &amp; news</div></div>
             <div class="ph"><img src="/media/app/club-gear.jpg" width="780" height="1688" decoding="async" alt="The committee with titles, club money and who has the club gear" /><div class="cap">Committee &amp; gear</div></div>
             <div class="ph"><img src="/media/app/club-money.jpg" width="780" height="1688" decoding="async" alt="Club money: money in, out and left, and the season fee with who hasn't paid yet" /><div class="cap">Fees &amp; money</div></div>
+            <div class="ph"><img src="/media/app/club-shop.jpg" width="780" height="1688" decoding="async" alt="The club shop: kit with prices and sizes, taking orders until Friday" /><div class="cap">Club shop</div></div>
           </div>
         </div>
         <div class="cta">
@@ -1206,7 +1242,7 @@
     pick('Cricket');
     // The chips at the top change the headline in place: team sports get "Know who's really coming", the rest stay friendly.
     const HERO = {
-      all: ["Find your <em>people</em>. Turn up together.", "Sport, gym, classes or a coffee in the park: find people near you, plan it in one place, and know who's really coming."],
+      all: ["Chat. Plan. <em>Play.</em>", "Your crew's chat with the game plan built in. See who's really coming, play chess or hand cricket between messages, and run your whole club in the same app."],
       team: ["Know who's <em>really</em> coming.", "Find people to play with, plan the game with your circle, and see who's on the way before it starts. No more \"yeah, I'm in\" from someone who never turns up."],
       fit: ["Find a <em>buddy</em>. Turn up together.", "Someone near you to train with, or a whole run club. Plan the session, say what to bring, and see who's really coming."],
       social: ["Find your <em>people</em>. Every week.", "A park catch-up, a walk and talk, coffee or a BBQ. The same friendly faces every week. No levels, no scores."],
