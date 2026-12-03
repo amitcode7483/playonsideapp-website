@@ -584,6 +584,13 @@
         .cplay .games { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; padding: 0; list-style: none; }
         .cplay .games li { border: 2px solid var(--navy); border-radius: 999px; padding: 6px 12px; font-weight: 700; font-size: 14px; background: var(--chalk); }
         @media (max-width: 960px) { .cplay .pp { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+        .cplay .crew { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr) minmax(0, 1fr); gap: 22px; align-items: center; margin-top: 40px; padding-top: 32px; border-top: 3px dashed rgba(20, 36, 58, .25); }
+        .cplay .crew .cp .ph { border: 3px solid var(--navy); border-radius: 22px; overflow: hidden; box-shadow: 6px 6px 0 var(--navy); background: #fff; }
+        .cplay .crew img { display: block; width: 100%; height: auto; }
+        .cplay .crew h3 { font-family: var(--display, inherit); font-size: clamp(30px, 3.4vw, 44px); margin: 6px 0 8px; color: var(--navy); line-height: 1; }
+        .cplay .crew p { color: var(--muted); line-height: 1.55; margin: 0 0 12px; }
+        .cplay .crew ul { margin: 0; padding-left: 0; list-style: none; display: grid; gap: 8px; font-weight: 600; color: var(--navy); }
+        @media (max-width: 960px) { .cplay .crew { grid-template-columns: repeat(2, minmax(0, 1fr)); } .cplay .crew .ct { grid-column: 1 / -1; grid-row: 1; } }
       </style>
       <div class="wrap">
         <div class="head" style="margin-bottom:0">
@@ -591,12 +598,26 @@
           <h2 id="play-h">The group chat, with games in it</h2>
           <p>Waiting for Saturday? Challenge your crew in the chat: one move at a time, whenever you've got a minute. Every win counts on your crew's table and your player card.</p>
         </div>
-        <ul class="games"><li>🏏 Hand cricket</li><li>♟️ Chess</li><li>🔴 Four in a row</li><li>⭕ Tic-tac-toe</li><li>✊ Rock paper scissors</li><li>🔢 Guess the number</li><li>🃏 21</li><li>🧠 Memory</li></ul>
+        <ul class="games"><li>🏏 Hand cricket</li><li>🏏 Crew vs Crew</li><li>♟️ Chess</li><li>🔴 Four in a row</li><li>⭕ Tic-tac-toe</li><li>✊ Rock paper scissors</li><li>🔢 Guess the number</li><li>🃏 21</li><li>🧠 Memory</li></ul>
         <div class="pp">
-          <figure><div class="ph"><img src="/media/app/play-chess.jpg" width="780" height="1688" loading="lazy" decoding="async" alt="Chess in the chat" /></div><figcaption><b>♟️ Chess, no clock</b><span>Make your move, get on with your day. Three days per move.</span></figcaption></figure>
-          <figure><div class="ph"><img src="/media/app/play-four.jpg" width="780" height="1688" loading="lazy" decoding="async" alt="Four in a row in the chat" /></div><figcaption><b>🔴 Quick ones too</b><span>Four in a row, hand cricket, 21: a game in a tea break.</span></figcaption></figure>
-          <figure><div class="ph"><img src="/media/app/play-table.jpg" width="780" height="1688" loading="lazy" decoding="async" alt="The crew's table" /></div><figcaption><b>🏆 Your crew's table</b><span>Who's winning, win rates and a crown for the best at each game.</span></figcaption></figure>
-          <figure><div class="ph"><img src="/media/app/play-card.jpg" width="780" height="1688" loading="lazy" decoding="async" alt="A player card in the chat" /></div><figcaption><b>🪪 Your player card</b><span>Games, turn-ups and wins in one card. Share it in any chat.</span></figcaption></figure>
+          <figure><div class="ph"><img src="/media/app/play-chess.jpg" width="748" height="1656" loading="lazy" decoding="async" alt="Chess in the chat" /></div><figcaption><b>♟️ Chess, no clock</b><span>Make your move, get on with your day. Three days per move.</span></figcaption></figure>
+          <figure><div class="ph"><img src="/media/app/play-four.jpg" width="748" height="1656" loading="lazy" decoding="async" alt="Four in a row in the chat" /></div><figcaption><b>🔴 Quick ones too</b><span>Four in a row, hand cricket, 21: a game in a tea break.</span></figcaption></figure>
+          <figure><div class="ph"><img src="/media/app/play-table.jpg" width="748" height="1656" loading="lazy" decoding="async" alt="The crew's table" /></div><figcaption><b>🏆 Your crew's table</b><span>Who's winning, win rates and a crown for the best at each game.</span></figcaption></figure>
+          <figure><div class="ph"><img src="/media/app/play-card.jpg" width="748" height="1656" loading="lazy" decoding="async" alt="A player card in the chat" /></div><figcaption><b>🪪 Your player card</b><span>Games, turn-ups and wins in one card. Share it in any chat.</span></figcaption></figure>
+        </div>
+        <div class="crew">
+          <div class="cp"><div class="ph"><img src="/media/app/crew-vs-crew.jpg" width="748" height="1656" loading="lazy" decoding="async" alt="Crew vs Crew: Office Crew batting against Chatswood X1, over by over" /></div></div>
+          <div class="ct">
+            <span class="kick">New · Crew vs Crew</span>
+            <h3>Your crew vs their crew</h3>
+            <p>Challenge another crew to team hand cricket: the office vs the club, uni mates vs flatmates. Everyone bats an over, both chats cheer along, and the rivalry score carries on to the rematch.</p>
+            <ul>
+              <li>🏏 3, 5 or 11 a side: the first to tap “I'll play” make the team</li>
+              <li>⏱ Play your over whenever you're free: two days to finish</li>
+              <li>🏆 Top scorer, best bowler and who's ahead in the rivalry</li>
+            </ul>
+          </div>
+          <div class="cp"><div class="ph"><img src="/media/app/crew-vs-crew-result.jpg" width="748" height="1656" loading="lazy" decoding="async" alt="Crew vs Crew result: Office Crew won by 9 runs, rivalry 2–1" /></div></div>
         </div>
       </div>
     </section>
@@ -612,11 +633,15 @@
       </style>
       <div class="wrap">
         <div class="head" style="margin-bottom:0">
-          <span class="kick">20-second films · sound on</span>
-          <h2 id="reels-h">Watch it in 20 seconds</h2>
-          <p>Real app screens in every one.</p>
+          <span class="kick">Short films · sound on</span>
+          <h2 id="reels-h">Watch it in 30 seconds</h2>
+          <p>Every one shows how the app works.</p>
         </div>
         <div class="rgrid">
+          <figure>
+            <video controls playsinline preload="none" poster="/media/reels/chat-plan-play.jpg" width="720" height="1280"><source src="/media/reels/chat-plan-play.mp4" type="video/mp4" />Your browser can't play this video.</video>
+            <figcaption><b>Play Onside in 30 seconds.</b> Chat, tap In, then play chess right in the chat.</figcaption>
+          </figure>
           <figure>
             <video controls playsinline preload="none" poster="/media/reels/saved-you-a-seat.jpg" width="720" height="1280"><source src="/media/reels/saved-you-a-seat.mp4" type="video/mp4" />Your browser can't play this video.</video>
             <figcaption><b>Someone saved you a seat.</b> Park catch-ups with the same friendly faces, every week.</figcaption>
@@ -628,10 +653,6 @@
           <figure>
             <video controls playsinline preload="none" poster="/media/reels/lunchtime-table-tennis.jpg" width="720" height="1280"><source src="/media/reels/lunchtime-table-tennis.mp4" type="video/mp4" />Your browser can't play this video.</video>
             <figcaption><b>Doubles at 12:30?</b> Lunchtime table tennis with the office crew, sorted.</figcaption>
-          </figure>
-          <figure>
-            <video controls playsinline preload="none" poster="/media/reels/gym-6am.jpg" width="720" height="1280"><source src="/media/reels/gym-6am.mp4" type="video/mp4" />Your browser can't play this video.</video>
-            <figcaption><b>5:45am. Five more minutes?</b> Not when your gym buddy is counting on you.</figcaption>
           </figure>
         </div>
       </div>
