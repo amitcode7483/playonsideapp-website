@@ -11,7 +11,7 @@
   <meta property="og:image" content="https://playonsideapp.com/og-image.jpg" />
   <meta property="og:site_name" content="Play Onside" />
   <meta name="twitter:card" content="summary_large_image" />
-<meta name="description" content="Read your circle's upcoming games from your club's website or spreadsheet with a Play Onside API key." />
+<meta name="description" content="Read your circle's upcoming games with a Play Onside API key, or make a Chat &amp; Play game for the chat." />
 <meta name="theme-color" content="#2E7D4F" />
 <link rel="icon" href="/favicon.ico" sizes="48x48" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -67,7 +67,7 @@ p code,li code,td code{background:var(--paper);border:1px solid var(--line);bord
 
 <p class="kick">Developers · early access</p>
 <h1>Build on Play Onside</h1>
-<p class="lead">Show your circle's upcoming games on your club's website, a spreadsheet or a scoreboard screen. A read-only key does it: time, place, and how many are in, maybe and out.</p>
+<p class="lead">Show your circle's upcoming games on your club's website, a spreadsheet or a scoreboard screen with a read-only key. Or make a game people play right in the chat.</p>
 
 <div class="box soft">
 <p><strong>What a key can see:</strong> one circle you run, and its upcoming games with counts only. Never names, emails, phone numbers or addresses. A game at someone's home shows as “Amit's place”, never the address.</p>
@@ -113,11 +113,77 @@ p code,li code,td code{background:var(--paper);border:1px solid var(--line);bord
 <tr><td><code>503</code></td><td>The API is switched off for now. Try again later.</td></tr>
 </table>
 
+<h2>Make a Chat &amp; Play game</h2>
+<p>Invite only for now: email <a href="mailto:playonsideapp@gmail.com">playonsideapp@gmail.com</a> with your idea. Once you're in, sign in at <a href="https://web.playonsideapp.com">web.playonsideapp.com</a>, open your account menu › <strong>Developers</strong>, and add your game.</p>
+<ol class="steps">
+<li><strong>Write one small file</strong> (20 KB at most) that defines <code>const game = { start, view, move, result }</code>. Two players take turns or pick at the same time.</li>
+<li><strong>Upload it.</strong> We scan it and play 200 test games. It has to finish every one, with no errors.</li>
+<li><strong>Test it in your own crew</strong>: open the chat › + › Chat &amp; Play. Only that crew can see it.</li>
+<li><strong>Send it for review.</strong> We read the code and play it. Once it's live, everyone can play it, with your name on it.</li>
+</ol>
+
+<h3>The four functions</h3>
+<table>
+<tr><th>Function</th><th>Gives back</th></tr>
+<tr><td><code>start()</code></td><td>The starting state: anything that fits in JSON.</td></tr>
+<tr><td><code>view(state, player)</code></td><td>What player <code>0</code> or <code>1</code> sees (<code>-1</code>: someone watching): <code>{ title, lines: [text], choices: [{ label, value }] }</code>. Choices are what that player can tap now; empty when it isn't their turn. 12 lines and 12 choices at most.</td></tr>
+<tr><td><code>move(state, player, value)</code></td><td>The new state. To refuse a move, <code>throw new Error("Not your turn")</code>.</td></tr>
+<tr><td><code>result(state)</code></td><td><code>null</code> while it's on, or <code>{ winner: 0 }</code>, <code>{ winner: 1 }</code> or <code>{ winner: null }</code> for a draw.</td></tr>
+</table>
+
+<h3>An example: Odd or even</h3>
+<pre><code>// Odd or even: both pick 1-5 fingers at once. Odd total: player 0 wins the point. First to 3.
+const game = {
+  start() {
+    return { score: [0, 0], pick: [null, null], last: null };
+  },
+  view(s, p) {
+    const lines = ["Score " + s.score[0] + " - " + s.score[1] + ". First to 3."];
+    if (s.last) lines.push("Last round: " + s.last[0] + " + " + s.last[1] + " = " + (s.last[0] + s.last[1]));
+    const done = this.result(s);
+    const mine = p &gt;= 0 &amp;&amp; !done &amp;&amp; s.pick[p] === null;
+    if (p &gt;= 0 &amp;&amp; !done &amp;&amp; s.pick[p] !== null) lines.push("You picked " + s.pick[p] + ". Waiting…");
+    return {
+      title: p === 0 ? "You're odd" : p === 1 ? "You're even" : "Odd or even",
+      lines,
+      choices: mine ? [1, 2, 3, 4, 5].map((n) =&gt; ({ label: String(n), value: String(n) })) : [],
+    };
+  },
+  move(s, p, v) {
+    const n = Number(v);
+    if (!(n &gt;= 1 &amp;&amp; n &lt;= 5)) throw new Error("Pick 1 to 5");
+    if (s.pick[p] !== null) throw new Error("You've picked");
+    const pick = s.pick.slice();
+    pick[p] = n;
+    if (pick[0] !== null &amp;&amp; pick[1] !== null) {
+      const score = s.score.slice();
+      score[(pick[0] + pick[1]) % 2 === 1 ? 0 : 1]++;
+      return { score, pick: [null, null], last: pick };
+    }
+    return { score: s.score, pick, last: s.last };
+  },
+  result(s) {
+    if (s.score[0] &gt;= 3) return { winner: 0 };
+    if (s.score[1] &gt;= 3) return { winner: 1 };
+    return null;
+  },
+};
+</code></pre>
+
+<h3>What a game can't do</h3>
+<p>Games run in a locked box on our server: no internet, no files, no timers, no names or contact details, 8 MB of memory and a tenth of a second per move. Before a file is accepted we also refuse:</p>
+<ul>
+<li><code>eval</code>, <code>Function</code>, <code>constructor</code>, prototypes, <code>Proxy</code> or <code>Reflect</code></li>
+<li><code>import</code>, <code>require</code>, <code>fetch</code>, <code>window</code>, <code>process</code>, timers, promises or workers</li>
+<li>links, web addresses, phone numbers, hidden or escaped characters, long encoded strings, and lines over 200 characters (no minified code: we read every line)</li>
+<li>ads, betting or gambling, adult content, or anything that asks people for their details</li>
+</ul>
+
 <h2>The rules</h2>
 <ul>
 <li><strong>People first.</strong> Use what you read for your own club or crew. Don't sell it, share it or build profiles of people.</li>
 <li><strong>No money moves.</strong> Play Onside keeps records only: no payments, bets or gambling.</li>
-<li><strong>Read-only for now.</strong> Posting games and alerts when people answer may come later.</li>
+<li><strong>Read-only for now.</strong> The API only reads. Posting games and alerts when people answer may come later.</li>
 <li><strong>Fair use.</strong> We may limit or switch off a key that's misused. The <a href="/terms/">Terms</a> and <a href="/privacy/">Privacy Policy</a> apply.</li>
 </ul>
 
