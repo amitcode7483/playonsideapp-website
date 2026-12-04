@@ -1,0 +1,1032 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>How it works: plan games and see who's really coming | Play Onside</title>
+  <link rel="canonical" href="https://playonsideapp.com/how/" />
+  <meta property="og:url" content="https://playonsideapp.com/how/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://playonsideapp.com/og-image.jpg" />
+  <meta property="og:site_name" content="Play Onside" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="description" content="See who's really coming, buzz the late ones, try game day and pick your sport: how Play Onside works." />
+  <meta name="keywords" content="sports app, find players near me, find people to play sport with, cricket team app, box cricket, turf cricket, badminton partner, tennis partner, table tennis, football, social sport, plan games, split costs, team availability, WhatsApp group alternative, sports club app, coaching classes, Play Onside" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "Play Onside", "url": "https://playonsideapp.com", "logo": "https://playonsideapp.com/apple-touch-icon.png", "sameAs": ["https://www.instagram.com/playonsideapp/"]}, {"@type": "MobileApplication", "name": "Play Onside", "operatingSystem": "iOS, Android", "applicationCategory": "SportsApplication", "url": "https://playonsideapp.com", "description": "Find people to play sport with, plan games with your group, see who's really coming and split the cost. Cricket, badminton, tennis, table tennis, football and more.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "AUD"}, "installUrl": ["https://apps.apple.com/app/play-onside/id6830015365", "https://play.google.com/store/apps/details?id=com.playonsideapp.app"]}]}</script>
+  <meta property="og:title" content="Play Onside" />
+  <meta property="og:description" content="See who's really coming, buzz the late ones, try game day and pick your sport: how Play Onside works." />
+  <meta name="theme-color" content="#2E7D4F" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" />
+  <style>
+    :root {
+      --chalk: #F5F7F2; --paper: #FFFFFF; --line: #DCE3DA;
+      --navy: #14243A; --navy-soft: #2B3B52; --muted: #56627A;
+      --turf: #2E7D4F; --turf-dark: #23633E; --turf-soft: #E2EFE6;
+      --ball: #B3261E; --ball-soft: #F7E1DF;
+      --amber: #9A6A09; --amber-dot: #E2A11B; --amber-soft: #FBF0D6;
+      --grey-soft: #ECEFF3;
+      --gutter: 24px;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body { background: var(--chalk); color: var(--navy); font: 17px/1.6 'Barlow', system-ui, sans-serif; }
+    a { color: var(--turf); font-weight: 600; }
+    :focus-visible { outline: 3px solid var(--amber-dot); outline-offset: 3px; border-radius: 6px; }
+    h1, h2, h3 { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; margin: 0; line-height: 0.92; letter-spacing: -0.01em; }
+    p { margin: 0; }
+    button { font: inherit; cursor: pointer; }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 0 var(--gutter); }
+
+    /* ---------- Hero: the ground ---------- */
+    .field {
+      color: var(--chalk);
+      background:
+        repeating-linear-gradient(90deg, rgba(255,255,255,.045) 0 64px, rgba(0,0,0,.035) 64px 128px),
+        var(--turf);
+      position: relative; overflow: hidden;
+    }
+    .field::after { /* boundary rope sweeping through */
+      content: ''; position: absolute; width: 1500px; height: 1500px; border: 3px dashed rgba(245,247,242,.28);
+      border-radius: 50%; left: -720px; top: -380px; pointer-events: none;
+    }
+    header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 80px; position: relative; z-index: 1; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--chalk); text-decoration: none; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 28px; }
+    .brand svg { width: 32px; height: 32px; }
+
+    .top a.follow { text-decoration: none; color: var(--chalk); border: 2px solid var(--chalk); border-radius: 999px; padding: 7px 16px; font-size: 15px; }
+    .top a.follow:hover { background: var(--chalk); color: var(--turf); }
+
+    .hero { display: grid; grid-template-columns: 1fr 1.05fr; gap: 56px; align-items: center; padding: 20px var(--gutter) 64px; position: relative; z-index: 1; }
+    .hero h1 { font-size: clamp(64px, 10.5vw, 148px); text-transform: none; }
+    .hero .lead { font-size: 21px; margin-top: 26px; max-width: 28em; color: #E8F1EA; }
+    .stores { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 4px; }
+    .store { display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 6px 18px 6px 14px; border-radius: 12px; background: #000; color: #fff; text-decoration: none; border: 1.5px solid rgba(255,255,255,.35); font-family: 'Barlow', system-ui, sans-serif; font-weight: 700; font-size: 19px; line-height: 1.05; }
+    .store small { display: block; font-size: 11.5px; font-weight: 500; opacity: .85; }
+    .store:hover { background: #1a1a1a; }
+    .stores.dark .store { border-color: #000; }
+    .hero .soon { margin-top: 30px; display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-weight: 600; }
+    .pill { display: inline-flex; align-items: center; gap: 9px; background: var(--chalk); color: var(--navy); border-radius: 999px; padding: 10px 18px; font-size: 16px; font-weight: 700; }
+    .pill .seam { width: 12px; height: 12px; border-radius: 50%; background: var(--ball); }
+    .hero .soon .where { color: #E8F1EA; font-weight: 500; }
+    .hero-sports { list-style: none; margin: 20px 0 22px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+    .hero-sports a { display: inline-flex; align-items: center; min-height: 38px; padding: 0 14px; border-radius: 999px; border: 2px solid rgba(245,247,242,.55); color: var(--chalk); text-decoration: none; font-weight: 700; font-size: 15px; white-space: nowrap; }
+    .hero-sports a:hover { background: rgba(245,247,242,.12); }
+    .hero-sports a.on { background: var(--chalk); color: var(--navy); border-color: var(--chalk); }
+    #hero-h, #hero-lead { transition: opacity .2s ease; }
+
+    /* ---------- Game-day card ---------- */
+    .gameday { background: var(--paper); color: var(--navy); border: 3px solid var(--navy); border-radius: 20px; box-shadow: 12px 12px 0 var(--navy); overflow: hidden; }
+    .gd-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 20px; border-bottom: 3px solid var(--navy); }
+    .gd-head h2 { font-size: 30px; }
+    .gd-head .ground { color: var(--muted); font-size: 15px; margin-top: 2px; }
+    .clock { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 26px; background: var(--navy); color: var(--chalk); border-radius: 10px; padding: 4px 12px; white-space: nowrap; min-width: 112px; text-align: center; font-variant-numeric: tabular-nums; }
+    .gd-body { display: grid; grid-template-columns: 1fr 1fr; }
+    .map { background: #EAF2EA; border-right: 3px solid var(--navy); position: relative; }
+    .map svg { display: block; width: 100%; height: 100%; min-height: 260px; }
+    .checkin { position: absolute; left: 10px; top: 10px; right: 10px; background: var(--navy); color: var(--chalk); font-size: 13px; font-weight: 600; border-radius: 10px; padding: 7px 10px; opacity: 0; transform: translateY(-6px); transition: opacity .3s, transform .3s; }
+    .checkin.on { opacity: 1; transform: none; }
+    .players { list-style: none; margin: 0; padding: 6px 16px; }
+    .players li { display: grid; grid-template-columns: 34px 1fr; gap: 10px; align-items: center; padding: 9px 0; border-bottom: 1px solid var(--line); }
+    .players li:last-child { border-bottom: 0; }
+    .avatar { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 13px; color: #fff; background: var(--muted); transition: background-color .3s; }
+    .p-name { font-weight: 700; line-height: 1.2; display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+    .p-detail { font-size: 13.5px; color: var(--muted); line-height: 1.3; }
+    .status { font-size: 12.5px; font-weight: 700; border-radius: 999px; padding: 3px 9px; white-space: nowrap; }
+    .s-here  { background: var(--turf-soft); color: var(--turf); }
+    .s-way   { background: var(--turf-soft); color: var(--turf); }
+    .s-late  { background: var(--amber-soft); color: var(--amber); }
+    .s-out   { background: var(--ball-soft); color: var(--ball); }
+    .s-quiet { background: var(--grey-soft); color: var(--muted); }
+    .nudge { border: 2px solid var(--navy); background: var(--paper); color: var(--navy); border-radius: 999px; font-size: 12.5px; font-weight: 700; padding: 2px 10px; margin-top: 4px; }
+    .nudge:hover { background: var(--navy); color: var(--paper); }
+    .gd-foot { border-top: 3px solid var(--navy); padding: 14px 20px 16px; display: grid; gap: 10px; }
+    .gd-controls { display: flex; align-items: center; gap: 14px; }
+    .play { border: 0; background: var(--ball); color: #fff; font-weight: 700; border-radius: 999px; padding: 9px 18px; white-space: nowrap; display: inline-flex; gap: 8px; align-items: center; }
+    .play:hover { background: #8F1E17; }
+    .play svg { width: 12px; height: 12px; }
+    input[type=range] { flex: 1; accent-color: var(--turf); height: 28px; }
+    .gd-summary { display: flex; justify-content: space-between; font-size: 15px; font-weight: 700; }
+    .gd-summary .count { color: var(--turf); }
+    .gd-summary .hint { color: var(--muted); font-weight: 500; }
+
+    /* ---------- Sections ---------- */
+    section { padding: 72px 0; }
+    .head { max-width: 760px; margin-bottom: 32px; }
+    .head h2 { font-size: clamp(44px, 6vw, 76px); }
+    .head p { color: var(--navy-soft); font-size: 19px; margin-top: 14px; }
+
+    /* Scoreboard ticker */
+    .ticker { background: var(--navy); color: var(--chalk); overflow: hidden; border-bottom: 3px solid var(--navy); }
+    .ticker .track { display: flex; width: max-content; animation: tick 38s linear infinite; will-change: transform; }
+    .ticker.paused .track { animation-play-state: paused; }
+    .ticker:hover .track { animation-play-state: paused; }
+    .ticker ul { list-style: none; display: flex; margin: 0; padding: 14px 0; }
+    .ticker li { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 22px; padding: 0 28px; white-space: nowrap; display: flex; align-items: center; gap: 10px; }
+    .ticker li::before { content: ''; width: 10px; height: 10px; border-radius: 50%; background: var(--c, #6DB883); }
+    @keyframes tick { to { transform: translateX(-50%); } }
+
+    /* Real app screens */
+    .phones { --edge: max(var(--gutter), calc((100vw - 1200px) / 2 + var(--gutter))); display: flex; gap: 28px; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding-inline: var(--edge); padding: 8px var(--edge) 26px; scrollbar-width: thin; }
+    .phones figure { margin: 0; flex: 0 0 auto; width: 250px; scroll-snap-align: start; contain: layout paint; }
+    .phones img { display: block; width: 250px; height: auto; border-radius: 30px; border: 6px solid var(--navy); box-shadow: 8px 8px 0 var(--navy); background: var(--navy); }
+    .phones figcaption { margin-top: 16px; font-size: 15px; color: var(--muted); line-height: 1.45; }
+    .phones figcaption b { display: block; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 22px; color: var(--navy); }
+    @media (max-width: 600px) { .phones figure, .phones img { width: 210px; } }
+
+    /* Flyers */
+    section.flyers { background: var(--navy); color: var(--chalk); background-image: radial-gradient(rgba(255,255,255,.06) 1.5px, transparent 1.5px); background-size: 22px 22px; }
+    .flyer-band { display: grid; grid-template-columns: 1fr 1.25fr; gap: 56px; align-items: center; }
+    .flyer-copy .kicker { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 20px; letter-spacing: .08em; text-transform: uppercase; color: #FFD166; margin-bottom: 10px; }
+    .flyer-copy h2 { font-size: clamp(44px, 6vw, 72px); color: var(--chalk); }
+    .flyer-copy p { color: #C9D2DF; font-size: 18px; margin-top: 18px; max-width: 30em; }
+    .flyer-points { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 8px; }
+    .flyer-points li { padding-left: 30px; position: relative; color: var(--chalk); font-weight: 600; }
+    .flyer-points li::before { content: '✓'; position: absolute; left: 0; top: -1px; width: 22px; height: 22px; border-radius: 50%; background: var(--turf); color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; }
+    .flyer-row { display: flex; gap: 32px; justify-content: center; }
+    .flyer { margin: 0; width: 240px; display: flex; flex-direction: column; gap: 16px; }
+    .flyer img { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 18px 40px rgba(0,0,0,.45); transition: transform .2s; background: #fff; }
+    .flyer.f1 img { transform: rotate(-3deg); }
+    .flyer.f2 img { transform: rotate(2.5deg) translateY(18px); }
+    .flyer a:hover img, .flyer a:focus-visible img { transform: rotate(0) translateY(-6px) scale(1.02); }
+    .flyer figcaption { display: flex; flex-direction: column; gap: 4px; margin-top: 18px; }
+    .flyer figcaption b { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 26px; color: var(--chalk); }
+    .flyer figcaption span { color: #A9B4C6; font-size: 14.5px; }
+    .flyer .dl { align-self: flex-start; margin-top: 10px; background: #FFD166; color: var(--navy); text-decoration: none; font-weight: 700; border-radius: 999px; padding: 9px 18px; font-size: 15px; }
+    .flyer .dl::before { content: '↓ '; }
+    .flyer .dl:hover { background: #fff; }
+    .flyer .dl { white-space: nowrap; }
+    @media (max-width: 860px) { .flyer-band { grid-template-columns: 1fr; gap: 40px; } .flyer { width: 46%; } .flyer-row { gap: 8%; } .flyer figcaption b { font-size: 22px; } .flyer figcaption span { font-size: 13px; } .flyer .dl { padding: 8px 14px; font-size: 14px; } }
+
+    /* Try-it boards */
+    .boards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    section.new { background: var(--turf-soft); border-top: 3px solid var(--navy); border-bottom: 3px solid var(--navy); }
+    .new-eyebrow { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 15px; letter-spacing: .12em; text-transform: uppercase; color: var(--turf-dark); background: var(--paper); border: 2px solid var(--navy); border-radius: 999px; padding: 4px 12px; margin-bottom: 14px; }
+    .newgrid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 22px; }
+    .nf { background: var(--paper); border: 3px solid var(--navy); border-radius: 20px; box-shadow: 7px 7px 0 var(--navy); overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+    .nf .shot { height: 168px; overflow: hidden; border-bottom: 3px solid var(--navy); background: var(--chalk); }
+    .nf .shot img { display: block; width: 100%; height: auto; margin-top: calc(var(--y) * -216.4%); }
+    .nf .txt { padding: 16px 20px 20px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .nf h3 { font-size: 30px; line-height: 1; }
+    .nf p { margin: 0; font-size: 16px; line-height: 1.45; color: var(--muted); }
+    .nf .tag { align-self: flex-start; margin-top: auto; padding-top: 8px; font-size: 13px; font-weight: 700; color: var(--turf-dark); }
+    .nf.big { background: var(--navy); color: var(--chalk); display: grid; grid-template-columns: 1fr; }
+    .nf.big .txt { padding: 26px 26px 10px; gap: 12px; }
+    .nf.big h3 { font-size: clamp(38px, 4.4vw, 56px); color: var(--chalk); }
+    .nf.big p { color: #C9D2DF; font-size: 18px; }
+    .nf.big .tag { color: #FFD166; }
+    .nf.big .shot { height: 300px; border: 0; background: transparent; padding: 0 26px; display: flex; align-items: flex-start; justify-content: center; }
+    .nf.big .shot img { width: min(100%, 340px); border-radius: 22px 22px 0 0; border: 6px solid #0B1626; border-bottom: 0; margin-top: 0; }
+    .buzzes { display: flex; flex-wrap: wrap; gap: 8px; }
+    .buzzes span { font-size: 14px; font-weight: 700; border-radius: 999px; padding: 4px 12px; background: rgba(255,255,255,.1); color: var(--chalk); }
+    .buzzes span.b { background: #FFD166; color: var(--navy); }
+    @media (min-width: 640px) { .newgrid { grid-template-columns: 1fr 1fr; } .nf.big { grid-column: 1 / -1; grid-template-columns: 1.1fr 1fr; } .nf.big .shot { height: auto; min-height: 320px; padding-top: 26px; align-self: stretch; } .nf.big .shot img { height: 100%; object-fit: cover; object-position: top; } }
+    @media (min-width: 1000px) { .newgrid { grid-template-columns: 1.15fr 1.15fr 1fr 1fr; } .nf.big { grid-column: 1 / 3; grid-row: 1 / 3; grid-template-columns: 1fr; grid-template-rows: auto 1fr; } .nf.big .shot { min-height: 0; height: 100%; padding-top: 0; position: relative; } .nf.big .shot img { position: absolute; top: 0; left: 50%; transform: translateX(-50%); height: 100%; width: auto; max-width: calc(100% - 52px); object-fit: cover; object-position: top; } }
+    .board { background: var(--paper); border: 3px solid var(--navy); border-radius: 18px; box-shadow: 7px 7px 0 var(--navy); padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+    .board .when { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 19px; color: var(--turf); }
+    .board h3 { font-size: 36px; }
+    .board .say { color: var(--navy-soft); font-size: 16px; }
+    .votes { display: grid; gap: 8px; }
+    .opt { width: 100%; display: grid; gap: 6px; border: 2px solid var(--navy); border-radius: 12px; padding: 10px 12px; background: var(--paper); text-align: left; color: var(--navy); }
+    .opt:hover { background: var(--chalk); }
+    .opt[aria-pressed=true] { background: var(--turf-soft); border-color: var(--turf); }
+    .opt .row { display: flex; justify-content: space-between; gap: 12px; font-weight: 700; }
+    .opt .n { color: var(--muted); font-weight: 600; }
+    .opt .bar { height: 8px; border-radius: 999px; background: var(--grey-soft); overflow: hidden; }
+    .opt .bar i { display: block; height: 100%; background: var(--turf); border-radius: 999px; transition: width .35s; }
+    .result { margin-top: auto; font-weight: 700; color: var(--turf); min-height: 1.6em; }
+    .split label { display: grid; gap: 4px; font-weight: 600; font-size: 15px; }
+    .split label span { display: flex; justify-content: space-between; }
+    .split label b { font-family: 'Barlow Condensed', sans-serif; font-size: 22px; }
+    .split input[type=range] { accent-color: var(--ball); width: 100%; }
+    .each { margin-top: auto; background: var(--navy); color: var(--chalk); border-radius: 12px; padding: 12px 14px; display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+    .each strong { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; line-height: 1; }
+    .each span { font-size: 14px; color: #C9D2DE; text-align: right; }
+    .quiet-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+    .quiet-list li { display: flex; align-items: center; justify-content: space-between; gap: 10px; border: 2px solid var(--line); border-radius: 12px; padding: 8px 10px; transition: border-color .3s, background-color .3s; }
+    .quiet-list li.done { border-color: var(--turf); background: var(--turf-soft); }
+    .quiet-list .who { font-weight: 700; display: grid; line-height: 1.2; }
+    .quiet-list .who small { font-weight: 500; color: var(--muted); font-size: 13.5px; }
+    .poke { border: 0; background: var(--ball); color: #fff; font-weight: 700; border-radius: 999px; padding: 6px 14px; font-size: 14px; }
+    .poke:hover { background: #8F1E17; }
+    .poke:disabled { background: var(--turf); cursor: default; }
+
+
+    /* ---------- The debrief: after the game ---------- */
+    section.pub { background: #1C1512; color: #F3E9DA; padding-top: 64px;
+      background-image: radial-gradient(900px 380px at 50% -40px, rgba(226,161,27,.28), transparent 70%),
+                        repeating-linear-gradient(90deg, rgba(255,255,255,.025) 0 2px, transparent 2px 120px); }
+    .neon { font-family: 'Caveat', cursive; font-weight: 700; font-size: clamp(64px, 9vw, 112px); line-height: 1; color: #FFE7B0; text-align: center;
+      text-shadow: 0 0 6px #FFC857, 0 0 18px #E2A11B, 0 0 42px #E2A11B, 0 0 80px rgba(179,38,30,.7); }
+    .pub-lead { text-align: center; color: #D9C9B2; font-size: 19px; margin: 10px auto 34px; max-width: 34em; }
+    .chalkboard { border: 14px solid #6B4423; border-radius: 10px; box-shadow: inset 0 0 0 3px #3E2614, 0 18px 0 #120D0B;
+      background: radial-gradient(circle at 30% 20%, rgba(255,255,255,.06), transparent 60%), #24302B;
+      padding: 28px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
+    .chalk { font-family: 'Caveat', cursive; color: #F1F0E8; }
+    .slate { padding: 0 26px; }
+    .slate + .slate { border-left: 2px dashed rgba(241,240,232,.25); }
+    .slate h3 { font-family: 'Caveat', cursive; font-weight: 700; font-size: 44px; color: #FFE7B0; line-height: 1; }
+    .slate .note { font-size: 15px; color: #C7CFC9; margin: 6px 0 14px; }
+    .chalk-btn { width: 100%; text-align: left; background: transparent; border: 0; border-bottom: 1px dashed rgba(241,240,232,.22); color: #F1F0E8; padding: 9px 2px; display: flex; justify-content: space-between; align-items: center; gap: 10px; font-family: 'Caveat', cursive; font-size: 27px; line-height: 1.1; }
+    .chalk-btn:hover { color: #FFE7B0; }
+    .chalk-btn[aria-pressed=true] { color: #FFE7B0; }
+    .chalk-btn small { font-family: 'Barlow', sans-serif; font-size: 13px; color: #AEB8B2; display: block; }
+    .tally { display: inline-flex; gap: 3px; align-items: center; min-height: 24px; }
+    .tally svg { height: 24px; }
+    .star { color: #FFC857; font-size: 22px; visibility: hidden; }
+    .chalk-btn[aria-pressed=true] .star { visibility: visible; }
+    .pub-result { font-family: 'Caveat', cursive; font-size: 26px; color: #FFE7B0; margin-top: 12px; min-height: 1.3em; }
+    .pub-foot { text-align: center; color: #A89A86; font-size: 14px; margin-top: 30px; }
+
+    /* Sport switcher */
+    section.sports { background: var(--paper); border-bottom: 3px solid var(--navy); }
+    .switch { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+    .switch button { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 26px; padding: 8px 22px; border-radius: 999px; border: 2px solid var(--navy); background: transparent; color: var(--navy); }
+    .switch button:hover { background: var(--chalk); }
+    .switch button[aria-pressed=true] { background: var(--navy); color: var(--chalk); }
+    .stage { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 40px; align-items: center; }
+    .pitch { background: var(--turf); border-radius: 18px; border: 3px solid var(--navy); box-shadow: 7px 7px 0 var(--navy); aspect-ratio: 16 / 10; display: grid; place-items: center; overflow: hidden;
+      background-image: repeating-linear-gradient(90deg, rgba(255,255,255,.05) 0 40px, rgba(0,0,0,.04) 40px 80px); }
+    .pitch.clay { background-color: #B5562F; }
+    .pitch.wood { background-color: #B98A52; background-image: repeating-linear-gradient(90deg, rgba(0,0,0,.06) 0 2px, transparent 2px 46px); }
+    .pitch.lanes { background-color: #C89A5F; background-image: none; }
+    .pitch svg { width: 92%; height: 92%; }
+    .stage h3 { font-size: clamp(40px, 5vw, 60px); }
+    .stage .eg { font-size: 20px; color: var(--navy-soft); margin-top: 16px; }
+    .stage .who { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .stage .who span { border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: 15px; color: var(--navy-soft); background: var(--chalk); }
+
+    /* Launch */
+    .launch { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 56px; align-items: center; }
+    .launch p { color: var(--navy-soft); font-size: 19px; margin-top: 18px; max-width: 34em; }
+    .actions { display: flex; flex-direction: column; gap: 22px; align-items: flex-start; }
+    .actions .stores { margin-top: 0; }
+    .actions .store { min-height: 60px; padding: 8px 22px 8px 16px; font-size: 21px; }
+    .actions .store small { font-size: 12.5px; }
+    .more { display: flex; flex-wrap: wrap; gap: 8px 26px; padding-top: 18px; border-top: 1px solid rgba(20,36,58,.15); width: 100%; }
+    .more a { display: inline-flex; align-items: center; gap: 8px; color: var(--navy); font-weight: 700; font-size: 17px; text-decoration: none; }
+    .more a:hover { color: var(--ball); }
+    @media (max-width: 560px) { .actions .stores { width: 100%; flex-wrap: nowrap; gap: 10px; } .actions .store { flex: 1 1 0; min-width: 0; justify-content: center; padding: 8px 10px; font-size: 17px; } .actions .store small { font-size: 11px; } }
+    .btn { display: inline-flex; align-items: center; text-decoration: none; font-weight: 700; font-size: 17px; border-radius: 999px; padding: 13px 24px; }
+    .btn.primary { background: var(--ball); color: #fff; }
+    .btn.primary:hover { background: #8F1E17; }
+    .btn.plain { color: var(--navy); border: 2px solid var(--navy); }
+    .btn.plain:hover { background: var(--navy); color: var(--chalk); }
+
+    footer.site { border-top: 3px solid var(--navy); padding: 28px 0 40px; color: var(--muted); font-size: 15px; }
+    footer.site .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    footer.site a { color: var(--navy); }
+
+    @media (max-width: 1000px) {
+      .hero { grid-template-columns: 1fr; gap: 44px; }
+      .boards { grid-template-columns: 1fr 1fr; }
+      .chalkboard { grid-template-columns: 1fr; }
+      .slate { padding: 18px 0; }
+      .slate + .slate { border-left: 0; border-top: 2px dashed rgba(241,240,232,.25); }
+      .board.wide { grid-column: 1 / -1; }
+      .stage { grid-template-columns: 1fr; gap: 28px; }
+      .launch { grid-template-columns: 1fr; gap: 28px; }
+    }
+    @media (max-width: 720px) {
+      :root { --gutter: 16px; }
+      section { padding: 56px 0; }
+      .gd-body { grid-template-columns: 1fr; }
+      .map { border-right: 0; border-bottom: 3px solid var(--navy); }
+      .map svg { min-height: 220px; }
+      .boards { grid-template-columns: 1fr; gap: 20px; }
+      .chalkboard { padding: 16px; border-width: 10px; }
+      .ticker li { font-size: 19px; padding: 0 20px; }
+      .gameday { box-shadow: 7px 7px 0 var(--navy); }
+      .gd-head h2 { font-size: 26px; }
+      .clock { font-size: 22px; min-width: 96px; }
+      .switch button { font-size: 21px; padding: 6px 16px; }
+      .gd-summary { flex-direction: column; gap: 2px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .checkin, .avatar, .opt .bar i, .quiet-list li { transition: none; } .ticker .track { animation: none; } }
+
+    /* Sticky menu + get-the-app, the three reasons, who it's for, and the phone bar. */
+    .nav { position: sticky; top: 0; z-index: 50; background: rgba(20,36,58,.96); backdrop-filter: blur(8px); }
+    .nav .wrap { display:flex; align-items:center; justify-content:space-between; gap:16px; height:58px; }
+    .nav .links { display:flex; gap:22px; overflow-x:auto; scrollbar-width:none; }
+    .nav .links a { color:#C9D2DF; text-decoration:none; font-weight:600; font-size:15px; white-space:nowrap; }
+    .nav .links a:hover { color:#fff; }
+    .nav .get { background:#FFD166; color:var(--navy); font-weight:800; text-decoration:none; border-radius:999px; padding:9px 18px; font-size:15px; white-space:nowrap; }
+    .getbar { display:none; }
+    @media (max-width: 720px) {
+      .nav .get { display:none; } .nav .links { gap:18px; } .nav .wrap { height:50px; }
+      .hero-sports, .top a.follow, .hero .soon { display:none; }
+      .hero { padding-bottom: 36px; }
+      .getbar { display:flex; position:fixed; left:0; right:0; bottom:0; z-index:60; gap:10px; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); background:rgba(20,36,58,.97); }
+      .getbar a { flex:1; text-align:center; text-decoration:none; background:#000; color:#fff; border:1.5px solid rgba(255,255,255,.35); border-radius:14px; padding:9px 6px; font-weight:700; font-size:15px; }
+      .getbar a small { display:block; font-size:10px; font-weight:500; opacity:.8; }
+      footer.site { padding-bottom: 90px; }
+    }
+    section.reasons .rs { list-style:none; margin:24px 0 0; padding:0; display:grid; gap:18px; grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .reasons .rs li { background:var(--paper); border:2px solid var(--navy); border-radius:24px; overflow:hidden; display:flex; flex-direction:column; }
+    .reasons .rs .txt { padding:20px 22px 10px; }
+    .reasons .rs h3 { margin:0 0 6px; font-size:24px; color:var(--navy); }
+    .reasons .rs p { margin:0; color:var(--muted); line-height:1.5; }
+    .reasons .rs .shot { margin-top:auto; height:330px; overflow:hidden; padding:0 30px; }
+    .reasons .rs .shot img { width:100%; height:auto; display:block; border-radius:18px 18px 0 0; border:3px solid var(--navy); border-bottom:0; }
+    @media (max-width: 900px) { section.reasons .rs { grid-template-columns:1fr; } .reasons .rs .shot { height:260px; } }
+    section.forall { background: var(--turf-soft); }
+    .forall .fa { list-style:none; margin:24px 0 0; padding:0; display:grid; gap:16px; grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .forall .fa li { background:var(--paper); border-radius:20px; padding:22px; border:1.5px solid var(--line); }
+    .forall .fa .em { font-size:34px; line-height:1; }
+    .forall .fa h3 { margin:10px 0 6px; font-size:22px; color:var(--navy); }
+    .forall .fa p { margin:0; color:var(--muted); line-height:1.5; }
+    @media (max-width: 900px) { .forall .fa { grid-template-columns:1fr; } }
+    .morehead { padding-top:24px; }
+    .morehead h2 { color: var(--muted); }
+    html { scroll-padding-top: 70px; }
+
+    /* Hero v2: the reel playing in a phone, floating cards, a tighter headline. */
+    .hero { grid-template-columns: 1.1fr .9fr; padding-top: 28px; }
+    .hero h1 { font-size: clamp(52px, 7.2vw, 104px); line-height: .95; }
+    .hero h1 em { font-style: normal; color: #FFD166; }
+    .eyebrow-pill { display:inline-block; background: rgba(245,247,242,.14); border:1.5px solid rgba(245,247,242,.35); color: var(--chalk); border-radius:999px; padding:7px 14px; font-weight:700; font-size:14px; margin-bottom:18px; letter-spacing:.02em; }
+    .heroshow { position: relative; justify-self: center; width: min(310px, 80vw); padding: 10px 0 20px; }
+    .hphone { position: relative; border-radius: 44px; border: 10px solid #0B1220; overflow: hidden; background:#0B1220; box-shadow: 14px 14px 0 var(--navy), 0 30px 80px rgba(0,0,0,.35); aspect-ratio: 9/16; }
+    .hphone video { width:100%; height:100%; object-fit: cover; display:block; }
+    .hphone .sound { position:absolute; left:50%; bottom:16px; transform:translateX(-50%); border:0; background:rgba(11,18,32,.82); color:#fff; font-weight:700; font-size:14px; padding:8px 14px; border-radius:999px; cursor:pointer; }
+    .float { position:absolute; background:#fff; color:var(--navy); border:2.5px solid var(--navy); border-radius:16px; padding:10px 14px; box-shadow: 5px 5px 0 var(--navy); font-size:13px; line-height:1.3; animation: bob 4s ease-in-out infinite; white-space:nowrap; }
+    .float b { display:block; font-size:16px; }
+    .float span { color: var(--muted); }
+    .float.f1 { left:-120px; top:70px; }
+    .float.f2 { right:-120px; top:44%; animation-delay: -1.3s; }
+    .float.f3 { left:-90px; bottom:60px; animation-delay: -2.6s; }
+    @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    @media (prefers-reduced-motion: reduce) { .float { animation:none; } }
+    @media (max-width: 1000px) { .hero { grid-template-columns: 1fr; } .float.f1 { left:-40px; } .float.f2 { right:-40px; } .float.f3 { left:-30px; } }
+    @media (max-width: 720px) { .heroshow { width: 62vw; } .float { font-size:11px; padding:7px 10px; } .float b { font-size:13px; } .float.f1 { left:-28px; top:30px; } .float.f2 { right:-34px; } .float.f3 { display:none; } }
+    section.trygd .gameday { max-width: 640px; }
+    @media (max-width: 720px) { section.trygd .gameday { display:block; } }
+
+    /* Hero phone: real screens, five cases, crossfading. */
+    .hphone .sl { position:absolute; inset:0; margin:0; opacity:0; animation: slide 20s infinite; animation-delay: calc(var(--i) * 4s); }
+    .hphone .sl:first-child { opacity:1; }
+    .hphone .sl img { width:100%; height:100%; object-fit:cover; object-position: top; display:block; }
+    .hphone .sl figcaption { position:absolute; left:10px; right:10px; bottom:12px; background:rgba(11,18,32,.88); color:#fff; font-weight:700; font-size:13px; text-align:center; padding:8px 10px; border-radius:12px; }
+    @keyframes slide { 0% { opacity:0; } 3% { opacity:1; } 20% { opacity:1; } 23% { opacity:0; } 100% { opacity:0; } }
+    @media (prefers-reduced-motion: reduce) { .hphone .sl { animation:none; opacity:0; } .hphone .sl:first-child { opacity:1; } }
+
+    /* Hero bubbles: one per case, popping in beside the phone in time with its screen. */
+    .heroshow .bub { position:absolute; z-index:2; background:#fff; color:var(--navy); border:2.5px solid var(--navy); border-radius:16px; padding:10px 14px; box-shadow:5px 5px 0 var(--navy); font-size:13px; line-height:1.3; white-space:nowrap; opacity:0; animation: bubpop 20s infinite; animation-delay: calc(var(--i) * 4s + .5s); }
+    .heroshow .bub b { display:block; font-size:16px; }
+    .heroshow .bub span { color:var(--muted); }
+    .heroshow .bub.l { left:-150px; transform-origin: right center; }
+    .heroshow .bub.r { right:-150px; transform-origin: left center; }
+    .heroshow .bub.live { animation: none; opacity:1; right:-46px; padding:6px 12px; background:#B3261E; color:#fff; border-color:#fff; box-shadow:none; }
+    .heroshow .bub.live b { font-size:13px; letter-spacing:.08em; display:flex; align-items:center; gap:6px; }
+    .heroshow .bub.live i { width:8px; height:8px; border-radius:50%; background:#fff; animation: blink 1.2s infinite; }
+    @keyframes bubpop { 0% { opacity:0; transform: scale(.6) translateY(10px); } 2% { opacity:1; transform: scale(1.08); } 3.5% { transform: scale(1); } 17% { opacity:1; transform: scale(1) translateY(-6px); } 19% { opacity:0; transform: scale(.9); } 100% { opacity:0; } }
+    @keyframes blink { 50% { opacity:.2; } }
+    @media (max-width: 1000px) { .heroshow .bub.l { left:-60px; } .heroshow .bub.r { right:-60px; } }
+    @media (max-width: 720px) { .heroshow .bub { font-size:11px; padding:7px 10px; } .heroshow .bub b { font-size:13px; } .heroshow .bub.l { left:-34px; } .heroshow .bub.r { right:-34px; } .heroshow .bub.live { right:-14px; } }
+    @media (prefers-reduced-motion: reduce) { .heroshow .bub { animation:none; } .heroshow .bub[style*="--i:0"] { opacity:1; } }
+
+    /* Uplift: each top section gets its own band, tighter spacing, smaller headings. */
+    section.reels, section.reasons, section.forall { padding: 56px 0; }
+    section.reels .head h2, section.reasons .head h2, section.forall .head h2, section.story .head h2 { font-size: clamp(34px, 4.4vw, 54px); }
+    .kick { display:inline-block; font-size:13px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; margin-bottom:10px; }
+    section.reels { background: var(--navy); }
+    section.reels .head h2 { color: var(--chalk); }
+    section.reels .head p { color:#C9D2DF; }
+    section.reels .kick { color:#FFD166; }
+    section.reels figcaption { color:#AFC0D6; }
+    section.reels figcaption b { color:#fff; }
+    section.reels video { border-color:#2B3B52; box-shadow: 0 18px 40px rgba(0,0,0,.35); }
+    section.reasons { background: var(--chalk); border-bottom: 3px solid var(--navy); }
+    section.reasons .kick { color: var(--turf); }
+    .reasons .rs li { box-shadow: 6px 6px 0 var(--navy); border-width: 2.5px; }
+    .reasons .rs li:nth-child(1) { border-top: 10px solid #2E9E5B; }
+    .reasons .rs li:nth-child(2) { border-top: 10px solid #E2A11B; }
+    .reasons .rs li:nth-child(3) { border-top: 10px solid #B3261E; }
+    .reasons .rs .shot { background: var(--turf-soft); padding: 18px 30px 0; height: 300px; }
+    .reasons .rs .txt { padding: 18px 22px 16px; }
+    section.forall { border-bottom: 3px solid var(--navy); }
+    section.forall .kick { color: var(--turf); }
+    .forall .fa li { border: 2px solid var(--navy); box-shadow: 5px 5px 0 var(--navy); }
+    @media (max-width: 720px) { section.reels, section.reasons, section.forall { padding: 40px 0; } .reasons .rs .shot { height: 240px; } }
+
+    /* Ticker: a yellow strip so it doesn't merge into the navy reels band. */
+    .ticker { background: #1E5A38; color: #E8F1EA; border-top: 1px solid rgba(255,255,255,.12); border-bottom: 1px solid rgba(0,0,0,.25); }
+    .ticker ul { padding: 10px 0; }
+    .ticker li { font-size: 18px; font-weight: 600; }
+    .ticker li::before { width: 8px; height: 8px; }
+
+    /* Download band and Try game day: their own colours instead of flat white. */
+    section#get { background: var(--turf); background-image: repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 90px,rgba(0,0,0,.04) 90px 180px); border-top:3px solid var(--navy); border-bottom:3px solid var(--navy); padding: 56px 0; }
+    section#get .head h2 { color: var(--chalk); font-size: clamp(36px, 4.6vw, 58px); }
+    section#get .head p { color: #E8F1EA; }
+    section#get .stores.dark .store { border-color: rgba(255,255,255,.35); }
+    section#get .more { border-top-color: rgba(255,255,255,.25) !important; }
+    section#get .more a { color: var(--chalk) !important; }
+    section.trygd { background: var(--turf-soft); padding: 64px 0; }
+    section.trygd .kick { color: var(--turf); }
+    section.trygd .head h2 { font-size: clamp(36px, 4.6vw, 58px); }
+    .gdgrid { display:grid; grid-template-columns: .8fr 1.2fr; gap: 48px; align-items:center; }
+    .gdgrid .head { margin:0; }
+    .gdpoints { list-style:none; padding:0; margin:18px 0 0; display:grid; gap:10px; }
+    .gdpoints li { padding-left:30px; position:relative; color:var(--navy); font-weight:600; }
+    .gdpoints li::before { content:"✓"; position:absolute; left:0; color:var(--turf); font-weight:800; }
+    section.trygd .gameday { max-width:none; }
+    @media (max-width: 1000px) { .gdgrid { grid-template-columns: 1fr; gap: 28px; } }
+
+    /* Sport picker now lives inside "Who it's for". */
+    .sportpick { margin-top: 32px; background: var(--paper); border: 2px solid var(--navy); border-radius: 24px; padding: 24px; box-shadow: 6px 6px 0 var(--navy); }
+    .sportpick h3 { margin: 0 0 14px; font-size: 22px; color: var(--navy); }
+    .sportpick .switch button, .sportpick .switch a { font-size: 17px; padding: 8px 18px; min-height: 0; }
+    .sportpick #sport-title { font-size: 34px; }
+    .sportpick .stage { grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 18px; align-items: center; }
+    .sportpick .pitch { max-height: 300px; }
+    @media (max-width: 900px) { .sportpick .stage { grid-template-columns: 1fr; } }
+
+    /* "More to explore": the demos and extras fold away so the page ends at the download band. */
+    details.explore { border-top: 3px solid var(--navy); }
+    details.explore > summary { list-style: none; cursor: pointer; background: var(--chalk); padding: 34px 0; }
+    details.explore > summary::-webkit-details-marker { display: none; }
+    details.explore > summary .wrap { display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    .explore .ex-t { display:flex; flex-direction:column; gap:4px; }
+    .explore .ex-t .kick { color: var(--turf); margin:0; }
+    .explore .ex-t b { font-size: 24px; color: var(--navy); }
+    .explore .ex-sub { color: var(--muted); font-size: 15px; }
+    .explore .ex-btn { background: var(--navy); color: var(--chalk); font-weight: 800; border-radius: 999px; padding: 12px 22px; white-space:nowrap; }
+    .explore .ex-btn i { font-style: normal; display:inline-block; transition: transform .2s; }
+    details.explore[open] .ex-btn i { transform: rotate(180deg); }
+    details.explore[open] .ex-btn::before { content: ""; }
+    details.explore[open] > summary { border-bottom: 3px solid var(--navy); }
+
+    .reasons .rs .shot { height: 230px !important; }
+    section.story .sgrid > li { padding: 18px 20px; }
+    section.story .promise li { padding: 0 0 0 26px; }
+    section.story, section.forall, section.reasons, section.reels { padding: 48px 0; }
+    section.sportsx { padding: 40px 0 8px; }
+    @media (max-width: 720px) { .reasons .rs .shot { height: 190px !important; } section.story, section.forall, section.reasons, section.reels { padding: 36px 0; } .reels .rgrid { gap: 12px; } }
+
+    /* Story cards: two even cards, then the privacy promises full width in columns. */
+    section.story .sgrid { grid-template-columns: 1fr 1fr !important; align-items: stretch !important; }
+    section.story .sgrid > li.wide { grid-column: 1 / -1; }
+    section.story .wide .promise { grid-template-columns: repeat(3, minmax(0,1fr)); column-gap: 28px; row-gap: 12px; }
+    @media (max-width: 900px) { section.story .sgrid { grid-template-columns: 1fr !important; } section.story .wide .promise { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <nav class="nav" aria-label="Pages">
+    <div class="wrap">
+      <div class="links"><a href="/play/">Chat &amp; play</a><a href="/clubs/">Clubs</a><a href="/how/">How it works</a><a href="/about/">About</a><a href="/help/">Help</a></div>
+      <a class="get" href="/#get">Get the app</a>
+    </div>
+  </nav>
+  <div class="field">
+    <header class="top">
+      <div class="wrap">
+        <a class="brand" href="/" aria-label="Play Onside home">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><defs><clipPath id="ballclip"><circle cx="16" cy="16" r="13"/></clipPath></defs><circle cx="16" cy="16" r="14" fill="#B3261E" stroke="#F5F7F2" stroke-width="1.6"/><g clip-path="url(#ballclip)" transform="rotate(-35 16 16)" fill="none" stroke="#F5F7F2" stroke-linecap="round"><path d="M0 16.6 Q16 13.6 32 16.6" stroke-width="1.5"/><path d="M0 14 Q16 11 32 14" stroke-width="1.1" stroke-dasharray="1.1 1.5"/><path d="M0 19.2 Q16 16.2 32 19.2" stroke-width="1.1" stroke-dasharray="1.1 1.5"/></g></svg>
+          Play Onside
+        </a>
+        <a class="follow" href="https://www.instagram.com/playonsideapp/">Follow on Instagram</a>
+      </div>
+    </header>
+    <div class="wrap pagehead">
+      <span class="eyebrow-pill">How it works</span>
+      <h1>Know who's <em>really</em> coming.</h1>
+      <p class="lead">Plan the game, see who's in, nudge the quiet ones, and buzz the late ones on game day.</p>
+    </div>
+  </div>
+  <style>
+    .pagehead { padding: 8px var(--gutter) 56px; position: relative; z-index: 1; }
+    .pagehead h1 { font-size: clamp(48px, 7.5vw, 96px); text-transform: none; margin-top: 14px; }
+    .pagehead h1 em { font-style: normal; color: #FFD166; }
+    .pagehead .lead { font-size: 20px; margin-top: 18px; max-width: 34em; color: #E8F1EA; }
+  </style>
+  <main>
+    <section class="reasons" id="features" aria-labelledby="reasons-h">
+      <div class="wrap">
+        <div class="head" style="margin-bottom:0">
+          <span class="kick">Features</span>
+          <h2 id="reasons-h">Three things your group chat can't do</h2>
+          <p>Real screens from the app.</p>
+        </div>
+        <ul class="rs">
+          <li><div class="txt"><h3>✅ See who's really coming</h3><p>Everyone taps In, Maybe or Out. A real count, a waitlist when it's full, and one tap nudges the quiet ones.</p></div><div class="shot"><img src="/media/app/game.jpg" width="390" height="844" loading="lazy" decoding="async" alt="A game page: who's really coming, with In, Maybe and Out" /></div></li>
+          <li><div class="txt"><h3>🔔 Buzz the late ones</h3><p>On game day, see who's here and who's on the way. Buzz anyone who isn't moving yet.</p></div><div class="shot"><img src="/media/app/on-my-way.jpg" width="390" height="844" loading="lazy" decoding="async" alt="On my way: who's here, who's on the way, with a Buzz button" /></div></li>
+          <li><div class="txt"><h3>🙏 Ask the boss, officially</h3><p>Need the OK at home? Pick what you'll offer and send a very formal leave application. The boss answers with one tap.</p></div><div class="shot"><img src="/media/app/leave.jpg" width="390" height="844" loading="lazy" decoding="async" alt="Leave pass: pick what you'll offer, then send to the boss" /></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="forall" id="forall" aria-labelledby="forall-h">
+      <div class="wrap">
+        <div class="head" style="margin-bottom:0">
+          <span class="kick">Who it's for</span>
+          <h2 id="forall-h">For your team, your gym buddy, your class and your park crew</h2>
+        </div>
+        <ul class="fa">
+          <li><div class="em">🏏⚽🏸</div><h3>Team sports</h3><p>Cricket, football, badminton, tennis, table tennis, golf and bowling. Plan the game, pick the team, split the ground fee, and head to the pub after.</p></li>
+          <li><div class="em">🏋️🏃🧘</div><h3>Gym, running and yoga</h3><p>Find a buddy near you or plan a group session. Pick 1 buddy or a whole run club, and say what to bring.</p></li>
+          <li><div class="em">🎓</div><h3>Coaches and trainers</h3><p>Open your class to everyone nearby. People sign up straight away, and you see who's coming. Free to list: in the app, Me → Become a coach.</p></li>
+          <li><div class="em">👋☕🌳</div><h3>Social meet-ups</h3><p>Not here to compete? Meet the same friendly faces every week: a park catch-up, a walk and talk, coffee or a BBQ. No levels, no scores. Someone saves you a seat.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <details class="explore" id="explore" open>
+      <summary>
+        <span class="wrap"><span class="ex-t"><span class="kick">More to explore</span><b>Pick your sport, try the demos, grab a club flyer</b><span class="ex-sub">Every sport · game day · real app screens · new this season · pick a time · the debrief · flyers</span></span><span class="ex-btn">Show more <i>⌄</i></span></span>
+      </summary>
+    <section class="sportsx"><div class="wrap">
+        <div class="sportpick">
+          <h3 id="sports-h">Pick a sport to see how it works</h3>
+          <div class="switch" role="group" aria-label="Choose a sport" id="switch"></div>
+        <div class="stage">
+          <div class="pitch" id="pitch" aria-hidden="true"></div>
+          <div>
+            <h3 id="sport-title"></h3>
+            <p class="eg" id="sport-eg"></p>
+            <div class="who" id="sport-who"></div>
+          </div>
+        </div>
+        </div>
+    </div></section>
+    <section class="trygd" aria-labelledby="trygd-h">
+      <div class="wrap">
+        <div class="gdgrid">
+        <div class="head">
+          <span class="kick">More to explore · have a go</span>
+          <h2 id="trygd-h">Try game day</h2>
+          <p>Press play and watch Sunday nets come together, minute by minute.</p>
+          <ul class="gdpoints"><li>30-minute check-in goes to everyone</li><li>See who's here, on the way or running late</li><li>Know who can't make it before you start</li></ul>
+        </div>
+        <article class="gameday" aria-label="Try it: game day for Sunday nets">
+        <div class="gd-head">
+          <div>
+            <h2>Sunday nets</h2>
+            <p class="ground">Beauchamp Oval, 9:00 am</p>
+          </div>
+          <div class="clock" id="clock" aria-live="polite">60 min</div>
+        </div>
+        <div class="gd-body">
+          <div class="map">
+            <svg viewBox="0 0 300 260" role="img" aria-label="Map of players heading to the ground">
+              <rect width="300" height="260" fill="#EAF2EA"/>
+              <path d="M0 70 H300 M0 196 H300 M70 0 V260 M232 0 V260" stroke="#FFFFFF" stroke-width="9"/>
+              <path d="M0 70 H300 M0 196 H300 M70 0 V260 M232 0 V260" stroke="#D5E0D6" stroke-width="1"/>
+              <ellipse cx="152" cy="133" rx="60" ry="50" fill="#2E7D4F" stroke="#F5F7F2" stroke-width="2.5" stroke-dasharray="4 3"/>
+              <rect x="146" y="113" width="12" height="40" rx="2" fill="#D9C79C"/>
+              <g id="dots"></g>
+            </svg>
+            <div class="checkin" id="checkin">30-minute check-in sent to everyone</div>
+          </div>
+          <ul class="players" id="players"></ul>
+        </div>
+        <div class="gd-foot">
+          <div class="gd-controls">
+            <button class="play" id="play" type="button"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg><span>Play game day</span></button>
+            <input type="range" id="time" min="-60" max="0" step="1" value="-60" aria-label="Minutes before the start" />
+          </div>
+          <div class="gd-summary"><span class="count" id="count"></span><span class="hint" id="hint">Drag the slider or press play</span></div>
+        </div>
+      </article>
+        </div>
+      </div>
+    </section>
+
+
+
+    <section class="screens" aria-labelledby="screens-h">
+      <div class="wrap">
+        <div class="head">
+          <h2 id="screens-h">See the real app</h2>
+          <p>Real screens from Play Onside, here on game day for a cricket circle. Every sport works the same way.</p>
+        </div>
+      </div>
+      <div class="phones" tabindex="0" aria-label="App screens, scroll sideways">
+        <figure><img src="/media/app/home.jpg" width="390" height="844" loading="lazy" decoding="async" alt="Home: next up, a T20 today, 11 of 11 in, with check-in buttons" /><figcaption><b>Next up</b> Who's in, the weather, and check-in when it's close.</figcaption></figure>
+        <figure><img src="/media/app/game.jpg" width="390" height="844" loading="lazy" decoding="async" alt="The game page: date, ground booked, directions, forecast and who's really coming" /><figcaption><b>Game day</b> Directions, forecast, and who's really coming.</figcaption></figure>
+        <figure><img src="/media/app/on-my-way.jpg" width="390" height="844" loading="lazy" decoding="async" alt="On my way: who's here, who's on the way and how far, with a Buzz button for each late player" /><figcaption><b>On my way</b> See who's close, and buzz the ones who aren't.</figcaption></figure>
+        <figure><img src="/media/app/team-field.jpg" width="390" height="844" loading="lazy" decoding="async" alt="The team sheet: batting order and a cricket field with each fielder's spot" /><figcaption><b>The team</b> Batting order and the field, from the captain.</figcaption></figure>
+        <figure><img src="/media/app/after.jpg" width="390" height="844" loading="lazy" decoding="async" alt="After the game: who's keen and votes for the pub" /><figcaption><b>After the game</b> Who's keen, and where to.</figcaption></figure>
+        <figure><img src="/media/app/chat.jpg" width="390" height="844" loading="lazy" decoding="async" alt="The circle chat with the team sheet and after-game cards" /><figcaption><b>Your circle</b> Chat, polls, games and the team, together.</figcaption></figure>
+        <figure><img src="/media/app/games.jpg" width="390" height="844" loading="lazy" decoding="async" alt="Your games: waiting on you, today, and the week ahead" /><figcaption><b>Your games</b> Everything coming up, across every circle.</figcaption></figure>
+        <figure><img src="/media/app/stats.jpg" width="390" height="844" loading="lazy" decoding="async" alt="Your stats and badges" /><figcaption><b>Your record</b> Games, turning up, and badges.</figcaption></figure>
+        <figure><img src="/media/app/available.jpg" width="390" height="844" loading="lazy" decoding="async" alt="Who's available: a grid of players and weekends, with a cross for each day someone is away" /><figcaption><b>Who's available</b> The season's away dates, without the spreadsheet.</figcaption></figure>
+        <figure><img src="/media/app/fees.jpg" width="390" height="844" loading="lazy" decoding="async" alt="Match fees: the captain ticks who has paid, 2 of 4 paid" /><figcaption><b>Who's paid</b> Tick off match fees. The money stays between you.</figcaption></figure>
+        <figure><img src="/media/app/shot-guides.jpg" width="390" height="844" loading="lazy" decoding="async" alt="Shot guides: a cover drive played too late, edged and caught at 2nd slip, with a tip to fix it" /><figcaption><b>Shot guides</b> Pick a shot and your timing. See what went wrong.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="new" aria-labelledby="new-h">
+      <div class="wrap">
+        <div class="head">
+          <span class="new-eyebrow">Just landed</span>
+          <h2 id="new-h">New this season</h2>
+          <p>Built from how real clubs run today: WhatsApp groups, a season spreadsheet and a lot of chasing. New features arrive on Android first, with iPhone soon after.</p>
+        </div>
+        <ul class="newgrid">
+          <li class="nf big">
+            <div class="txt">
+              <h3>"5 mins away bro."<br>Sure.</h3>
+              <p><b style="color:#F5F7F2">On my way + Buzz.</b> Players who choose to share show up on a live map on game day, with how far away they are. The captain can buzz anyone who isn't here yet.</p>
+              <div class="buzzes" aria-hidden="true"><span>Raj · ~7 min</span><span>Tom · 10 min late</span><span class="b">🔔 Buzz</span></div>
+              <span class="tag">Sharing only when you tap "I'm on my way", and only with players in that game</span>
+            </div>
+            <div class="shot"><img src="/media/app/on-my-way.jpg" width="390" height="844" loading="lazy" decoding="async" alt="On my way: who's here, who's on the way and how far, with a Buzz button for each late player" /></div>
+          </li>
+          <li class="nf">
+            <div class="shot" style="--y:.2"><img src="/media/app/available.jpg" width="390" height="844" loading="lazy" decoding="async" alt="Who's available: players and weekends, with a cross for each day someone is away" /></div>
+            <div class="txt"><h3>✈️ Away dates</h3><p>Mark the weekends you can't play, once. The captain sees who's away while planning, and you won't get nudged for those days.</p></div>
+          </li>
+          <li class="nf">
+            <div class="shot" style="--y:.615"><img src="/media/app/fees.jpg" width="390" height="844" loading="lazy" decoding="async" alt="Match fees: the captain ticks who has paid" /></div>
+            <div class="txt"><h3>💵 Who's paid</h3><p>Tick off match fees game by game. Play Onside never handles money: post how to pay in the chat.</p></div>
+          </li>
+          <li class="nf">
+            <div class="shot" style="--y:.05"><img src="/media/app/fees.jpg" width="390" height="844" loading="lazy" decoding="async" alt="A game page with the forecast and an Add to calendar button" /></div>
+            <div class="txt"><h3>📅 Add to calendar</h3><p>One tap puts the game in your phone's calendar, ground and all.</p></div>
+          </li>
+          <li class="nf">
+            <div class="shot" style="--y:.33"><img src="/media/app/shot-guides.jpg" width="390" height="844" loading="lazy" decoding="async" alt="Shot guides: a cover drive played too late, edged and caught at 2nd slip" /></div>
+            <div class="txt"><h3>🏏 Shot guides</h3><p>Pick a shot and your timing. See where the ball goes, and how to fix it. Cricket and tennis to start.</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="boards-h">
+      <div class="wrap">
+        <div class="head">
+          <h2 id="boards-h">Group chats say yes. Play Onside shows up.</h2>
+          <p>Everything between "who's in?" and the start of the game, in one place. Have a go.</p>
+        </div>
+        <div class="boards">
+          <article class="board" aria-labelledby="vote-h">
+            <div class="when">During the week</div>
+            <h3 id="vote-h">Pick a time</h3>
+            <p class="say">The circle votes, and the time with the most players wins.</p>
+            <div class="votes" id="votes" role="group" aria-label="Vote for a time"></div>
+            <p class="result" id="vote-result" aria-live="polite"></p>
+          </article>
+          <article class="board split" aria-labelledby="split-h">
+            <div class="when">Once it's booked</div>
+            <h3 id="split-h">Ground booked</h3>
+            <p class="say">Ravi booked the ground. Work out the share, add it to the game, and everyone sees it before they say in.</p>
+            <label><span>Ground hire <b id="hire-out">$120</b></span><input type="range" id="hire" min="40" max="400" step="10" value="120" /></label>
+            <label><span>Players <b id="heads-out">8</b></span><input type="range" id="heads" min="2" max="22" step="1" value="8" /></label>
+            <div class="each" aria-live="polite"><strong id="each">$15</strong><span id="each-note">each · ✅ booked by Ravi</span></div>
+          </article>
+          <article class="board wide" aria-labelledby="poke-h">
+            <div class="when">Before the game</div>
+            <h3 id="poke-h">Nudge the quiet ones</h3>
+            <p class="say">Still on maybe, or haven't answered? One tap nudges them all.</p>
+            <ul class="quiet-list" id="quiet"></ul>
+            <button type="button" class="poke" id="nudge-all" style="align-self:flex-start;padding:10px 18px;font-size:16px">Nudge all 3</button>
+            <p class="result" id="poke-result" aria-live="polite"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="pub" aria-labelledby="pub-h">
+      <div class="wrap">
+        <h2 class="neon" id="pub-h">The debrief</h2>
+        <p class="pub-lead">Game's done. Pick where you're heading, crown player of the match, and hand out the duck of the day.</p>
+        <div class="chalkboard">
+          <div class="slate">
+            <h3>Where to after?</h3>
+            <p class="note">Tap to vote. Most ticks wins.</p>
+            <div id="venues" role="group" aria-label="Vote for where to go after the game"></div>
+            <p class="pub-result" id="venue-result" aria-live="polite"></p>
+          </div>
+          <div class="slate">
+            <h3>Player of the match</h3>
+            <p class="note">Who starred today?</p>
+            <div id="potd" role="group" aria-label="Vote for player of the day"></div>
+            <p class="pub-result" id="potd-result" aria-live="polite"></p>
+          </div>
+          <div class="slate">
+            <h3>Duck of the day</h3>
+            <p class="note">All in good fun: the howler of the day.</p>
+            <div id="duck" role="group" aria-label="Vote for duck of the day"></div>
+            <p class="pub-result" id="duck-result" aria-live="polite"></p>
+          </div>
+        </div>
+        <p class="pub-foot">Enjoy it responsibly.</p>
+      </div>
+    </section>
+
+
+    <section class="flyers" aria-labelledby="flyers-h">
+      <div class="wrap flyer-band">
+        <div class="flyer-copy">
+          <div class="kicker">For your club</div>
+          <h2 id="flyers-h">Pin one up in the clubhouse</h2>
+          <p>Free A4 flyers, ready to print. Hand them out at the nets, stick one on the noticeboard, or send the PDF to your club's group. The QR code takes players straight here.</p>
+          <ul class="flyer-points">
+            <li>Real app screens, nothing mocked up</li>
+            <li>QR code straight to playonsideapp.com</li>
+          </ul>
+        </div>
+        <div class="flyer-row">
+          <figure class="flyer f1">
+            <a href="/media/flyers/Play-Onside-Flyer-2-page.pdf" aria-label="Download the 2-page handout (PDF)"><img src="/media/flyers/flyer-p1.jpg" width="794" height="1123" loading="lazy" decoding="async" alt="Play Onside flyer front page: Know who's really coming" /></a>
+            <figcaption><b>2-page handout</b><span>Front and back · 0.8 MB</span><a class="dl" href="/media/flyers/Play-Onside-Flyer-2-page.pdf" download>Download PDF</a></figcaption>
+          </figure>
+          <figure class="flyer f2">
+            <a href="/media/flyers/Play-Onside-Flyer-4-page.pdf" aria-label="Download the 4-page flyer (PDF)"><img src="/media/flyers/flyer-p2.jpg" width="794" height="1123" loading="lazy" decoding="async" alt="Play Onside flyer: from who's in to the first ball" /></a>
+            <figcaption><b>4-page flyer</b><span>Plus pages for captains and players · 1.4 MB</span><a class="dl" href="/media/flyers/Play-Onside-Flyer-4-page.pdf" download>Download PDF</a></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+
+
+    </details>
+
+    <section id="get" aria-labelledby="launch-h">
+      <div class="wrap launch">
+        <div class="head" style="margin-bottom:0">
+          <h2 id="launch-h">Out now in 4 countries</h2>
+          <p>Free on iPhone and Android, for seven sports plus gym, running, yoga and social meet-ups, in Australia, New Zealand, India and the US. Made in Sydney. For players who turn up.</p>
+        </div>
+        <div class="actions">
+          <div class="stores dark">
+            <a class="store" href="https://apps.apple.com/app/play-onside/id6830015365" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.5 2-3.7 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9C6.1 7 4.5 8 3.7 9.5 1.9 12.6 3.2 17.2 5 19.7c.8 1.2 1.8 2.6 3.1 2.5 1.3 0 1.7-.8 3.3-.8s2 .8 3.3.8c1.4 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.6-4.4zM14 5.1c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg><span><small>Download on the</small>App Store</span></a>
+            <a class="store" href="https://play.google.com/store/apps/details?id=com.playonsideapp.app" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M4 2.6 14.2 12 4 21.4c-.4-.2-.7-.7-.7-1.2V3.8c0-.5.3-1 .7-1.2zm11.4 10.6 2.6 2.4-11.6 6.6 9-9zm0-2.4-9-9 11.6 6.6-2.6 2.4zm1.2 1.2 3-2.8 2.2 1.3c.9.5.9 1.6 0 2.1l-2.2 1.3-3-1.9z"/></svg><span><small>Get it on</small>Google Play</span></a>
+          </div>
+          <div class="more">
+            <a href="https://www.instagram.com/playonsideapp/" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>Follow on Instagram</a>
+            <a href="mailto:playonsideapp@gmail.com"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2"/></svg>Email us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>© 2026 <a href="https://virtuoussolutions.com.au">Virtuous Solutions Pty Ltd</a> (ABN 93 632 168 355)</span>
+      <span><a href="/help/">Help</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/delete-account/">Delete account</a> · <a href="/advertise/">Advertise</a> · <a href="/developers/">Developers</a> · <a href="mailto:playonsideapp@gmail.com">playonsideapp@gmail.com</a></span>
+    </div>
+  </footer>
+  <script>
+  (() => {
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // Pause the ticker while it's off screen, so scrolling stays smooth.
+    const tick = document.querySelector('.ticker');
+    if (tick && 'IntersectionObserver' in window) new IntersectionObserver(([e]) => tick.classList.toggle('paused', !e.isIntersecting)).observe(tick);
+    const $ = (id) => document.getElementById(id);
+    const GROUND = { x: 152, y: 133 };
+    const COLORS = { here: '#2E7D4F', way: '#2E7D4F', late: '#E2A11B', out: '#B3261E', quiet: '#8A94A6' };
+
+    // Minutes are relative to the start (-60 = an hour before). Check-in opens 30 minutes
+    // before; players tap On my way, Running late or I'm here (no location tracking).
+    const players = [
+      { id: 'amit',  name: 'Amit',  ini: 'AS', way: -28, here: -12, spot: [138, 120] },
+      { id: 'ravi',  name: 'Ravi',  ini: 'RS', way: -24, here: -4,  spot: [166, 124] },
+      { id: 'james', name: 'James', ini: 'JL', late: -14, lateMins: 10, spot: [140, 148] },
+      { id: 'tom',   name: 'Tom',   ini: 'TM', quiet: true, spot: [168, 146] },
+      { id: 'sam',   name: 'Sam',   ini: 'SA', out: true, why: 'Sore shoulder' },
+    ];
+
+    function state(p, t) {
+      if (p.out) return { s: 'out', label: "Can't make it", detail: p.why };
+      if (p.here !== undefined && t >= p.here) return { s: 'here', label: 'Here', detail: "Tapped I'm here" };
+      if (p.way !== undefined && t >= p.way) return { s: 'way', label: 'On the way', detail: 'Tapped On my way' };
+      if (p.late !== undefined && t >= p.late) return { s: 'late', label: 'Running late', detail: `About ${p.lateMins} min late` };
+      if (t >= -30) return { s: 'quiet', label: 'In', detail: p.quiet ? 'Said in on Thursday. No check-in yet' : 'Got the check-in reminder' };
+      return { s: 'quiet', label: 'In', detail: 'Said in this week' };
+    }
+
+    const list = $('players'), dots = $('dots');
+    players.forEach((p) => {
+      const li = document.createElement('li');
+      li.innerHTML = `<span class="avatar">${p.ini}</span><div><div class="p-name">${p.name}<span class="status"></span></div><div class="p-detail"></div></div>`;
+      p.li = li; list.appendChild(li);
+      if (!p.out) {
+        const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+        g.innerHTML = `<circle r="11" stroke="#FFFFFF" stroke-width="2.5"/><text text-anchor="middle" dy="3.6" font-size="9" font-weight="700" fill="#FFFFFF" font-family="Barlow, sans-serif">${p.ini}</text>`;
+        p.dot = g; dots.appendChild(g);
+      }
+    });
+
+    function render() {
+      const t = +$('time').value;
+      $('clock').textContent = t === 0 ? 'Start' : `${-t} min`;
+      $('checkin').classList.toggle('on', t >= -30);
+      let coming = 0, here = 0;
+      players.forEach((p) => {
+        const st = state(p, t);
+        const tag = p.li.querySelector('.status');
+        tag.className = `status s-${st.s}`; tag.textContent = st.label;
+        p.li.querySelector('.p-detail').textContent = st.detail;
+        p.li.querySelector('.avatar').style.background = COLORS[st.s];
+        if (!p.out) coming++;
+        if (st.s === 'here') here++;
+        if (p.dot) {
+          // Only at the ground once they've said they're here.
+          const [sx, sy] = p.spot;
+          p.dot.setAttribute('transform', `translate(${sx} ${sy})`);
+          p.dot.querySelector('circle').setAttribute('fill', COLORS.here);
+          p.dot.style.opacity = st.s === 'here' ? 1 : 0;
+        }
+      });
+      $('count').textContent = `${coming} of ${players.length} coming, ${here} here`;
+    }
+
+    let timer = null;
+    $('time').addEventListener('input', () => { stop(); render(); });
+    function stop() { if (timer) { clearInterval(timer); timer = null; } $('play').querySelector('span').textContent = 'Play game day'; }
+    $('play').addEventListener('click', () => {
+      if (timer) return stop();
+      const r = $('time');
+      if (+r.value >= 0) r.value = -60;
+      $('play').querySelector('span').textContent = 'Pause';
+      $('hint').textContent = 'Watch who checks in';
+      timer = setInterval(() => {
+        r.value = +r.value + 1; render();
+        if (+r.value >= 0) { stop(); $('hint').textContent = 'James is 10 min late and Tom never checked in. Now you know, before the first ball.'; }
+      }, reduce ? 20 : 140);
+    });
+    render();
+
+
+    // ---------- Try-it boards ----------
+    const times = [
+      { label: 'Saturday 2:00 pm', votes: 3 },
+      { label: 'Sunday 9:00 am', votes: 5 },
+      { label: 'Sunday 4:00 pm', votes: 2 },
+    ];
+    let mine = null;
+    const votes = $('votes');
+    function drawVotes() {
+      const total = times.reduce((n, t) => n + t.votes + (mine === t ? 1 : 0), 0);
+      votes.querySelectorAll('.opt').forEach((el, i) => {
+        const t = times[i], n = t.votes + (mine === t ? 1 : 0);
+        el.setAttribute('aria-pressed', String(mine === t));
+        el.querySelector('.n').textContent = `${n} ${n === 1 ? 'vote' : 'votes'}`;
+        el.querySelector('i').style.width = `${Math.round((n / total) * 100)}%`;
+      });
+      const counts = times.map((t) => t.votes + (mine === t ? 1 : 0));
+      const top = Math.max(...counts), leaders = times.filter((_, i) => counts[i] === top);
+      $('vote-result').textContent = !mine ? 'Tap a time to vote.'
+        : leaders.length > 1 ? `It's a tie at ${top}. One more vote decides it.`
+        : `${leaders[0].label} it is, with ${top} players in.`;
+    }
+    times.forEach((t) => {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'opt';
+      b.innerHTML = `<span class="row"><span>${t.label}</span><span class="n"></span></span><span class="bar"><i></i></span>`;
+      b.addEventListener('click', () => { mine = mine === t ? null : t; drawVotes(); });
+      votes.appendChild(b);
+    });
+    drawVotes();
+
+    function drawSplit() {
+      const hire = +$('hire').value, heads = +$('heads').value;
+      $('hire-out').textContent = `$${hire}`; $('heads-out').textContent = heads;
+      const each = hire / heads;
+      $('each').textContent = `$${each % 1 ? each.toFixed(2) : each}`;
+    }
+    $('hire').addEventListener('input', drawSplit); $('heads').addEventListener('input', drawSplit); drawSplit();
+
+    const quiet = [
+      { name: 'Tom', note: 'Said maybe on Thursday', reply: 'In' },
+      { name: 'Aisha', note: "Hasn't answered", reply: 'In' },
+      { name: 'Ben', note: 'No reply since Monday', reply: "Out: can't make it, sorry" },
+    ];
+    quiet.forEach((q) => {
+      const li = document.createElement('li');
+      li.innerHTML = `<span class="who">${q.name}<small>${q.note}</small></span>`;
+      $('quiet').appendChild(li);
+    });
+    $('nudge-all').addEventListener('click', () => {
+      const btn = $('nudge-all');
+      btn.disabled = true; btn.textContent = 'Nudged';
+      [...$('quiet').children].forEach((li, i) => setTimeout(() => {
+        li.classList.add('done'); li.querySelector('small').textContent = quiet[i].reply;
+        if (i === quiet.length - 1) $('poke-result').textContent = 'Everyone has answered. Now you know who\u2019s really coming.';
+      }, reduce ? 0 : 600 * (i + 1)));
+    });
+    $('poke-result').textContent = '3 players haven\u2019t answered.';
+
+
+    // ---------- The debrief ----------
+    const tallySvg = (n) => {
+      let out = '';
+      for (let g = 0; g < Math.floor(n / 5); g++) out += '<svg viewBox="0 0 30 24" aria-hidden="true"><path d="M4 2v20M10 2v20M16 2v20M22 2v20M1 20L27 4" stroke="#F1F0E8" stroke-width="2.4" stroke-linecap="round"/></svg>';
+      const r = n % 5;
+      if (r) out += `<svg viewBox="0 0 ${r * 6 + 2} 24" aria-hidden="true"><path d="${Array.from({ length: r }, (_, i) => `M${4 + i * 6} 2v20`).join('')}" stroke="#F1F0E8" stroke-width="2.4" stroke-linecap="round"/></svg>`;
+      return out;
+    };
+    function chalkVote(boxId, resultId, items, render) {
+      let pick = null;
+      const box = $(boxId);
+      const draw = () => {
+        box.querySelectorAll('.chalk-btn').forEach((b, i) => {
+          const it = items[i], n = it.n + (pick === it ? 1 : 0);
+          b.setAttribute('aria-pressed', String(pick === it));
+          b.querySelector('.tally').innerHTML = tallySvg(n);
+          b.querySelector('.tally').setAttribute('aria-label', `${n} votes`);
+        });
+        const counts = items.map((it) => it.n + (pick === it ? 1 : 0));
+        const top = Math.max(...counts), lead = items.filter((_, i) => counts[i] === top);
+        $(resultId).textContent = pick ? (lead.length > 1 ? 'Dead heat. Someone break the tie!' : render(lead[0])) : '';
+      };
+      items.forEach((it) => {
+        const b = document.createElement('button');
+        b.type = 'button'; b.className = 'chalk-btn';
+        b.innerHTML = `<span>${it.label}${it.star ? ' <span class="star" aria-hidden="true">★</span>' : ''}${it.sub ? `<small>${it.sub}</small>` : ''}</span><span class="tally"></span>`;
+        b.addEventListener('click', () => { pick = pick === it ? null : it; draw(); });
+        box.appendChild(b);
+      });
+      draw();
+    }
+    chalkVote('venues', 'venue-result', [
+      { label: 'The Royal', sub: 'Pub, 5 min walk', n: 4 },
+      { label: 'Chai and Chaat', sub: 'Cafe, next to the oval', n: 3 },
+      { label: 'Spice Route', sub: 'Curry house, 10 min drive', n: 4 },
+    ], (v) => `${v.label} it is. See you there!`);
+    chalkVote('potd', 'potd-result', [
+      { label: 'Amit', sub: '42 off 30 balls', n: 3, star: true },
+      { label: 'Ravi', sub: '3 wickets for 18', n: 3, star: true },
+      { label: 'James', sub: 'Two great catches', n: 1, star: true },
+    ], (p) => `${p.label} is player of the match!`);
+
+    chalkVote('duck', 'duck-result', [
+      { label: 'Tom', sub: 'Out first ball', n: 3 },
+      { label: 'Ben', sub: 'Dropped a sitter', n: 2 },
+      { label: 'Josh', sub: 'Ran himself out', n: 2 },
+    ], (p) => `${p.label} gets the duck. Quack! 🦆`);
+
+    // ---------- Sport switcher ----------
+    const chalk = '#F5F7F2';
+    const S = (w) => `stroke="${chalk}" stroke-width="${w}" fill="none"`;
+    const sports = {
+      Cricket: { cls: '', eg: 'Need one more for Saturday’s T20? Find a player at your level nearby, or a circle looking for one.',
+        who: ['T20 and tennis-ball', 'Nets sessions', 'Club and social'],
+        svg: `<svg viewBox="0 0 320 200"><ellipse cx="160" cy="100" rx="150" ry="92" ${S(3)} stroke-dasharray="6 5"/><ellipse cx="160" cy="100" rx="70" ry="50" ${S(1.5)} opacity=".6"/><rect x="150" y="62" width="20" height="76" fill="#D9C79C"/><path d="M147 70h26M147 130h26" stroke="${chalk}" stroke-width="2"/><g fill="${chalk}"><rect x="155" y="64" width="2" height="6"/><rect x="159" y="64" width="2" height="6"/><rect x="163" y="64" width="2" height="6"/><rect x="155" y="130" width="2" height="6"/><rect x="159" y="130" width="2" height="6"/><rect x="163" y="130" width="2" height="6"/></g><circle cx="205" cy="80" r="5" fill="#B3261E"/></svg>` },
+      Badminton: { cls: 'wood', eg: 'Find a doubles partner at your level for Tuesday night, and see the court cost before you say in.',
+        who: ['Singles and doubles', 'Social hits', 'Leagues'],
+        svg: `<svg viewBox="0 0 320 200"><rect x="40" y="20" width="240" height="160" ${S(3)}/><path d="M40 34h240M40 166h240M160 20v160M112 20v160M208 20v160M60 20v160M260 20v160" ${S(2)}/><path d="M160 14v172" stroke="#14243A" stroke-width="4"/></svg>` },
+      Tennis: { cls: 'clay', eg: 'Looking for a hit after work? Find someone nearby who plays like you.',
+        who: ['Hard and clay courts', 'Singles and doubles', 'Hit and giggle'],
+        svg: `<svg viewBox="0 0 320 200"><rect x="30" y="20" width="260" height="160" ${S(3)}/><path d="M30 40h260M30 160h260M95 40v120M225 40v120M95 100h130" ${S(2)}/><path d="M160 12v176" stroke="#14243A" stroke-width="4"/><circle cx="118" cy="70" r="6" fill="#D7E53B"/></svg>` },
+      Football: { cls: '', eg: 'Five-a-side short a keeper? Fill the gap tonight and see who’s actually on the way.',
+        who: ['Five-a-side', 'Futsal', 'Weekend kickabouts'],
+        svg: `<svg viewBox="0 0 320 200"><rect x="20" y="15" width="280" height="170" ${S(3)}/><path d="M160 15v170" ${S(2)}/><circle cx="160" cy="100" r="28" ${S(2)}/><rect x="20" y="60" width="40" height="80" ${S(2)}/><rect x="260" y="60" width="40" height="80" ${S(2)}/><circle cx="160" cy="100" r="3" fill="${chalk}"/></svg>` },
+      Golf: { cls: '', eg: 'Make up a four for Sunday morning, add the tee time, and skip the endless group chat.',
+        who: ['Nine and eighteen holes', 'Driving range', 'Social fours'],
+        svg: `<svg viewBox="0 0 320 200"><path d="M30 170 C90 150 110 120 150 110 S230 70 270 50" stroke="#5FA373" stroke-width="44" fill="none" stroke-linecap="round"/><ellipse cx="268" cy="50" rx="34" ry="24" fill="#6DB883"/><ellipse cx="120" cy="140" rx="18" ry="9" fill="#E8D9A8"/><path d="M272 50V18" stroke="${chalk}" stroke-width="2.5"/><path d="M272 18l18 7-18 7z" fill="#B3261E"/><circle cx="272" cy="50" r="3" fill="#14243A"/><circle cx="48" cy="166" r="4" fill="${chalk}"/></svg>` },
+      Bowling: { cls: 'lanes', eg: 'Get the crew together for Friday bowling, see who’s coming, and add the lane booking.',
+        who: ['Ten-pin', 'Lawn bowls', 'Leagues'],
+        svg: `<svg viewBox="0 0 320 200"><g fill="#E3C38F"><rect x="40" y="10" width="70" height="180"/><rect x="125" y="10" width="70" height="180"/><rect x="210" y="10" width="70" height="180"/></g><g stroke="#8C6534" stroke-width="2"><path d="M40 10v180M110 10v180M125 10v180M195 10v180M210 10v180M280 10v180"/></g><g fill="${chalk}" stroke="#14243A" stroke-width="1"><circle cx="160" cy="30" r="5"/><circle cx="153" cy="40" r="5"/><circle cx="167" cy="40" r="5"/><circle cx="146" cy="50" r="5"/><circle cx="160" cy="50" r="5"/><circle cx="174" cy="50" r="5"/></g><circle cx="160" cy="160" r="12" fill="#14243A"/></svg>` },
+      'Table tennis': { cls: 'wood', eg: 'Lunchtime doubles at the office table? See who’s in before you head down.',
+        who: ['Singles and doubles', 'Office lunchtime', 'Round robins'],
+        svg: `<svg viewBox="0 0 320 200"><rect x="40" y="40" width="240" height="120" rx="4" fill="#2F6FA8" stroke="${chalk}" stroke-width="3"/><path d="M160 40v120M40 100h240" ${S(2)}/><path d="M160 30v140" stroke="#14243A" stroke-width="4"/><circle cx="110" cy="76" r="6" fill="#F28C18"/></svg>` },
+    };
+    const sw = $('switch');
+    function pick(name) {
+      const s = sports[name];
+      sw.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.textContent === name)));
+      $('pitch').className = `pitch ${s.cls}`;
+      $('pitch').innerHTML = s.svg;
+      $('sport-title').textContent = name;
+      $('sport-eg').textContent = s.eg;
+      $('sport-who').innerHTML = s.who.map((w) => `<span>${w}</span>`).join('');
+    }
+    Object.keys(sports).forEach((name) => {
+      const b = document.createElement('button');
+      b.type = 'button'; b.textContent = name; b.addEventListener('click', () => pick(name));
+      sw.appendChild(b);
+    });
+    pick('Cricket');
+    // The chips at the top change the headline in place: team sports get "Know who's really coming", the rest stay friendly.
+    const HERO = {
+      all: ["Chat. Plan. <em>Play.</em>", "Your crew's chat with the game plan built in. See who's really coming, play chess or hand cricket between messages, and run your whole club in the same app."],
+      team: ["Know who's <em>really</em> coming.", "Find people to play with, plan the game with your circle, and see who's on the way before it starts. No more \"yeah, I'm in\" from someone who never turns up."],
+      fit: ["Find a <em>buddy</em>. Turn up together.", "Someone near you to train with, or a whole run club. Plan the session, say what to bring, and see who's really coming."],
+      social: ["Find your <em>people</em>. Every week.", "A park catch-up, a walk and talk, coffee or a BBQ. The same friendly faces every week. No levels, no scores."],
+    };
+    const heroH = $('hero-h'), heroLead = $('hero-lead');
+    const chips = document.querySelectorAll('.hero-sports a');
+    chips.forEach((a) => a.addEventListener('click', (e) => {
+      e.preventDefault();
+      const was = a.classList.contains('on');
+      chips.forEach((c) => c.classList.remove('on'));
+      if (!was) a.classList.add('on');
+      const mode = was ? 'all' : a.dataset.mode || 'team';
+      if (!was && a.dataset.sport) pick(a.dataset.sport);
+      heroH.style.opacity = heroLead.style.opacity = '0';
+      setTimeout(() => { heroH.innerHTML = HERO[mode][0]; heroLead.textContent = HERO[mode][1]; heroH.style.opacity = heroLead.style.opacity = '1'; }, 200);
+    }));
+  })();
+  </script>
+</body>
+</html>

@@ -16,10 +16,10 @@
   <meta property="og:title" content="Play Onside" />
   <meta property="og:description" content="Chat, plan and play: your crew's chat with the game plan and games built in, and your whole club in one app." />
   <meta name="theme-color" content="#2E7D4F" />
-  <link rel="icon" href="favicon.ico" sizes="48x48" />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32" />
-  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" />
@@ -477,9 +477,9 @@
   </style>
 </head>
 <body>
-  <nav class="nav" aria-label="Sections">
+  <nav class="nav" aria-label="Pages">
     <div class="wrap">
-      <div class="links"><a href="#watch">Watch</a><a href="#play">Chat &amp; play</a><a href="#features">Features</a><a href="#forall">Who it's for</a><a href="#clubs">Clubs</a><a href="#story">Our story</a><a href="/help/">Help</a></div>
+      <div class="links"><a href="/play/">Chat &amp; play</a><a href="/clubs/">Clubs</a><a href="/how/">How it works</a><a href="/about/">About</a><a href="/help/">Help</a></div>
       <a class="get" href="#get">Get the app</a>
     </div>
   </nav>
@@ -498,12 +498,8 @@
       <div>
         <span class="eyebrow-pill">Free · iPhone &amp; Android · Made in Sydney</span>
         <h1 id="hero-h">Chat. Plan. <em>Play.</em></h1>
-        <p class="lead" id="hero-lead">Your crew's chat with the game plan built in. See who's really coming, play chess or hand cricket between messages, and run your whole club in the same app.</p>
-        <ul class="hero-sports" aria-label="Sports in Play Onside">
-          <li><a href="#sports-h" data-sport="Cricket">🏏 Cricket</a></li><li><a href="#sports-h" data-sport="Badminton">🏸 Badminton</a></li><li><a href="#sports-h" data-sport="Tennis">🎾 Tennis</a></li>
-          <li><a href="#sports-h" data-sport="Football">⚽ Football</a></li><li><a href="#sports-h" data-sport="Golf">⛳ Golf</a></li><li><a href="#sports-h" data-sport="Bowling">🎳 Bowling</a></li><li><a href="#sports-h" data-sport="Table tennis">🏓 Table tennis</a></li>
-          <li><a href="#forall" data-mode="fit">🏋️ Gym</a></li><li><a href="#forall" data-mode="fit">🏃 Running</a></li><li><a href="#forall" data-mode="fit">🧘 Yoga</a></li><li><a href="#forall" data-mode="social">👋 Social</a></li>
-        </ul>
+        <p class="lead" id="hero-lead">Your crew's chat with the game plan built in. See who's really coming, then play chess or hand cricket between messages.</p>
+        <div class="herocta"><a class="watch30" href="/play/#watch">▶ Watch 30 seconds</a></div>
         <div class="stores">
           <a class="store" href="https://apps.apple.com/app/play-onside/id6830015365" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.5 2-3.7 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9C6.1 7 4.5 8 3.7 9.5 1.9 12.6 3.2 17.2 5 19.7c.8 1.2 1.8 2.6 3.1 2.5 1.3 0 1.7-.8 3.3-.8s2 .8 3.3.8c1.4 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.6-4.4zM14 5.1c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg><span><small>Download on the</small>App Store</span></a>
           <a class="store" href="https://play.google.com/store/apps/details?id=com.playonsideapp.app" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M4 2.6 14.2 12 4 21.4c-.4-.2-.7-.7-.7-1.2V3.8c0-.5.3-1 .7-1.2zm11.4 10.6 2.6 2.4-11.6 6.6 9-9zm0-2.4-9-9 11.6 6.6-2.6 2.4zm1.2 1.2 3-2.8 2.2 1.3c.9.5.9 1.6 0 2.1l-2.2 1.3-3-1.9z"/></svg><span><small>Get it on</small>Google Play</span></a>
@@ -528,266 +524,71 @@
     </div>
   </div>
 
-  <div class="ticker" aria-hidden="true">
-    <div class="track">
-      <ul>
-        <li style="--c:#6DB883">Amit is at the ground</li>
-        <li style="--c:#E2A11B">James is 9 min behind</li>
-        <li style="--c:#6DB883">Ground booked: $15 each</li>
-        <li style="--c:#E2A11B">Tom got a nudge</li>
-        <li style="--c:#6DB883">Tom is on the way</li>
-        <li style="--c:#6DB883">Saturday T20 needs 1 more</li>
-        <li style="--c:#6DB883">Tennis doubles: 4 of 4 in</li>
-        <li style="--c:#E2A11B">Thursday 5-a-side needs 2 more</li>
-        <li style="--c:#6DB883">Golf, 7:10 am tee time: 3 of 4 in</li>
-        <li style="--c:#6DB883">Ten-pin lane booked: $12 each</li>
-        <li style="--c:#E2A11B">Doubles partner wanted, Tuesday 7 pm</li>
-        <li style="--c:#6DB883">4 of 5 coming to Sunday nets</li>
-        <li style="--c:#E2A11B">Raj got buzzed 🔔</li>
-        <li style="--c:#6DB883">9 of 11 match fees paid</li>
-        <li style="--c:#E2A11B">Dev is away Saturday</li>
-      </ul>
-      <ul>
-        <li style="--c:#6DB883">Amit is at the ground</li>
-        <li style="--c:#E2A11B">James is 9 min behind</li>
-        <li style="--c:#6DB883">Ground booked: $15 each</li>
-        <li style="--c:#E2A11B">Tom got a nudge</li>
-        <li style="--c:#6DB883">Tom is on the way</li>
-        <li style="--c:#6DB883">Saturday T20 needs 1 more</li>
-        <li style="--c:#6DB883">Tennis doubles: 4 of 4 in</li>
-        <li style="--c:#E2A11B">Thursday 5-a-side needs 2 more</li>
-        <li style="--c:#6DB883">Golf, 7:10 am tee time: 3 of 4 in</li>
-        <li style="--c:#6DB883">Ten-pin lane booked: $12 each</li>
-        <li style="--c:#E2A11B">Doubles partner wanted, Tuesday 7 pm</li>
-        <li style="--c:#6DB883">4 of 5 coming to Sunday nets</li>
-        <li style="--c:#E2A11B">Raj got buzzed 🔔</li>
-        <li style="--c:#6DB883">9 of 11 match fees paid</li>
-        <li style="--c:#E2A11B">Dev is away Saturday</li>
-      </ul>
-    </div>
-  </div>
-
+  <style>
+    .herocta { margin-top: 22px; }
+    .herocta .watch30 { display: inline-flex; gap: 8px; align-items: center; color: var(--chalk); border: 2px solid var(--chalk); border-radius: 14px; padding: 11px 18px; font-weight: 800; text-decoration: none; }
+    .herocta .watch30:hover { background: var(--chalk); color: var(--turf); }
+    section.three { padding: 64px 0 56px; background: var(--chalk); }
+    .three .head h2 { font-size: clamp(36px, 4.6vw, 56px); }
+    .three .cards { list-style: none; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+    .three .cards li { background: var(--paper); border: 3px solid var(--navy); border-radius: 22px; box-shadow: 6px 6px 0 var(--navy); overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+    .three .shot { background: var(--turf-soft); height: 300px; overflow: hidden; display: flex; justify-content: center; padding-top: 18px; border-bottom: 3px solid var(--navy); }
+    .three .shot img { width: 62%; height: auto; align-self: flex-start; border-radius: 18px 18px 0 0; border: 3px solid var(--navy); border-bottom: 0; }
+    .three .txt { padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+    .three h3 { margin: 0; font-size: 28px; color: var(--navy); }
+    .three p { margin: 0; color: var(--muted); line-height: 1.5; }
+    .three .more { margin-top: auto; font-weight: 800; color: var(--turf); text-decoration: none; }
+    .three .more:hover { text-decoration: underline; }
+    section.clubband { background: var(--turf); color: #fff; padding: 52px 0; border-top: 3px solid var(--navy); border-bottom: 3px solid var(--navy); }
+    .clubband .wrap { display: flex; align-items: center; justify-content: space-between; gap: 28px; flex-wrap: wrap; }
+    .clubband h2 { color: #fff; font-size: clamp(34px, 4.4vw, 54px); margin: 0 0 8px; }
+    .clubband p { margin: 0; color: #E8F1EA; max-width: 40em; font-size: 18px; line-height: 1.5; }
+    .clubband ul { list-style: none; padding: 0; margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 10px 18px; font-weight: 700; }
+    .clubband li::before { content: "✓ "; }
+    .clubband a.go { background: #fff; color: var(--turf); font-weight: 800; text-decoration: none; padding: 14px 22px; border-radius: 14px; border: 2px solid var(--navy); white-space: nowrap; }
+    section.trust { background: var(--paper); padding: 56px 0; text-align: center; }
+    .trust h2 { font-size: clamp(32px, 4vw, 48px); margin: 0 0 6px; }
+    .trust .sub { color: var(--muted); margin: 0; }
+    .trust ul { list-style: none; padding: 0; margin: 22px auto 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .trust li { border: 2px solid var(--line); border-radius: 999px; padding: 9px 16px; font-weight: 700; color: var(--navy); background: var(--chalk); }
+    .trust .read { display: inline-block; margin-top: 18px; color: var(--turf); font-weight: 800; }
+    @media (max-width: 900px) { .three .cards { grid-template-columns: 1fr; } .three .shot { height: 260px; } .three .shot img { width: 52%; } }
+  </style>
   <main>
-    <section class="cplay" id="play" aria-labelledby="play-h">
-      <style>
-        section.cplay { background: var(--paper); border-top: 3px solid var(--navy); border-bottom: 3px solid var(--navy); padding: 56px 0; }
-        .cplay .kick { color: var(--turf); }
-        .cplay .head h2 { font-size: clamp(34px, 4.4vw, 54px); text-wrap: balance; }
-        .cplay .head p { max-width: 680px; }
-        .cplay .pp { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin-top: 26px; }
-        .cplay .pp figure { margin: 0; min-width: 0; }
-        .cplay .pp .ph { border: 3px solid var(--navy); border-radius: 22px; overflow: hidden; box-shadow: 6px 6px 0 var(--navy); background: #fff; }
-        .cplay .pp img { display: block; width: 100%; height: auto; }
-        .cplay .pp figcaption { margin-top: 12px; }
-        .cplay .pp figcaption b { display: block; font-size: 18px; color: var(--navy); }
-        .cplay .pp figcaption span { color: var(--muted); font-size: 15px; line-height: 1.45; }
-        .cplay .games { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; padding: 0; list-style: none; }
-        .cplay .games li { border: 2px solid var(--navy); border-radius: 999px; padding: 6px 12px; font-weight: 700; font-size: 14px; background: var(--chalk); }
-        @media (max-width: 960px) { .cplay .pp { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-        .cplay .crew { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr) minmax(0, 1fr); gap: 22px; align-items: center; margin-top: 40px; padding-top: 32px; border-top: 3px dashed rgba(20, 36, 58, .25); }
-        .cplay .crew .cp .ph { border: 3px solid var(--navy); border-radius: 22px; overflow: hidden; box-shadow: 6px 6px 0 var(--navy); background: #fff; }
-        .cplay .crew img { display: block; width: 100%; height: auto; }
-        .cplay .crew h3 { font-family: var(--display, inherit); font-size: clamp(30px, 3.4vw, 44px); margin: 6px 0 8px; color: var(--navy); line-height: 1; }
-        .cplay .crew p { color: var(--muted); line-height: 1.55; margin: 0 0 12px; }
-        .cplay .crew ul { margin: 0; padding-left: 0; list-style: none; display: grid; gap: 8px; font-weight: 600; color: var(--navy); }
-        @media (max-width: 960px) { .cplay .crew { grid-template-columns: repeat(2, minmax(0, 1fr)); } .cplay .crew .ct { grid-column: 1 / -1; grid-row: 1; } }
-      </style>
+    <section class="three" aria-labelledby="three-h">
       <div class="wrap">
         <div class="head" style="margin-bottom:0">
-          <span class="kick">New · Chat &amp; play</span>
-          <h2 id="play-h">The group chat, with games in it</h2>
-          <p>Waiting for Saturday? Challenge your crew in the chat: one move at a time, whenever you've got a minute. Every win counts on your crew's table and your player card.</p>
+          <h2 id="three-h">One app for your crew</h2>
+          <p>Keep the chat. Lose the chasing.</p>
         </div>
-        <ul class="games"><li>🏏 Hand cricket</li><li>🏏 Crew vs Crew</li><li>♟️ Chess</li><li>🔴 Four in a row</li><li>⭕ Tic-tac-toe</li><li>✊ Rock paper scissors</li><li>🔢 Guess the number</li><li>🃏 21</li><li>🧠 Memory</li></ul>
-        <div class="pp">
-          <figure><div class="ph"><img src="/media/app/play-chess.jpg" width="748" height="1656" loading="lazy" decoding="async" alt="Chess in the chat" /></div><figcaption><b>♟️ Chess, no clock</b><span>Make your move, get on with your day. Three days per move.</span></figcaption></figure>
-          <figure><div class="ph"><img src="/media/app/play-four.jpg" width="748" height="1656" loading="lazy" decoding="async" alt="Four in a row in the chat" /></div><figcaption><b>🔴 Quick ones too</b><span>Four in a row, hand cricket, 21: a game in a tea break.</span></figcaption></figure>
-          <figure><div class="ph"><img src="/media/app/play-table.jpg" width="748" height="1656" loading="lazy" decoding="async" alt="The crew's table" /></div><figcaption><b>🏆 Your crew's table</b><span>Who's winning, win rates and a crown for the best at each game.</span></figcaption></figure>
-          <figure><div class="ph"><img src="/media/app/play-card.jpg" width="748" height="1656" loading="lazy" decoding="async" alt="A player card in the chat" /></div><figcaption><b>🪪 Your player card</b><span>Games, turn-ups and wins in one card. Share it in any chat.</span></figcaption></figure>
-        </div>
-        <div class="crew">
-          <div class="cp"><div class="ph"><img src="/media/app/crew-vs-crew.jpg" width="748" height="1656" loading="lazy" decoding="async" alt="Crew vs Crew: Office Crew batting against Chatswood X1, over by over" /></div></div>
-          <div class="ct">
-            <span class="kick">New · Crew vs Crew</span>
-            <h3>Your crew vs their crew</h3>
-            <p>Challenge another crew to team hand cricket: the office vs the club, uni mates vs flatmates. Everyone bats an over, both chats cheer along, and the rivalry score carries on to the rematch.</p>
-            <ul>
-              <li>🏏 3, 5 or 11 a side: the first to tap “I'll play” make the team</li>
-              <li>⏱ Play your over whenever you're free: two days to finish</li>
-              <li>🏆 Top scorer, best bowler and who's ahead in the rivalry</li>
-            </ul>
-          </div>
-          <div class="cp"><div class="ph"><img src="/media/app/crew-vs-crew-result.jpg" width="748" height="1656" loading="lazy" decoding="async" alt="Crew vs Crew result: Office Crew won by 9 runs, rivalry 2–1" /></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="reels" id="watch" aria-labelledby="reels-h">
-      <style>
-        .reels .rgrid { display:grid; gap:18px; grid-template-columns: repeat(4, minmax(0,1fr)); margin-top:24px; }
-        .reels figure { margin:0; }
-        .reels video { width:100%; height:auto; aspect-ratio:9/16; border-radius:22px; background:var(--navy); border:3px solid var(--navy); display:block; }
-        .reels figcaption { margin-top:10px; color:var(--muted); font-size:15px; line-height:1.4; }
-        .reels figcaption b { display:block; color:var(--navy); font-size:17px; }
-        @media (max-width: 900px) { .reels .rgrid { grid-template-columns: repeat(2, minmax(0,1fr)); } }
-      </style>
-      <div class="wrap">
-        <div class="head" style="margin-bottom:0">
-          <span class="kick">Short films · sound on</span>
-          <h2 id="reels-h">Watch it in 30 seconds</h2>
-          <p>Every one shows how the app works.</p>
-        </div>
-        <div class="rgrid">
-          <figure>
-            <video controls playsinline preload="none" poster="/media/reels/chat-plan-play.jpg" width="720" height="1280"><source src="/media/reels/chat-plan-play.mp4" type="video/mp4" />Your browser can't play this video.</video>
-            <figcaption><b>Play Onside in 30 seconds.</b> Chat, tap In, then play chess right in the chat.</figcaption>
-          </figure>
-          <figure>
-            <video controls playsinline preload="none" poster="/media/reels/saved-you-a-seat.jpg" width="720" height="1280"><source src="/media/reels/saved-you-a-seat.mp4" type="video/mp4" />Your browser can't play this video.</video>
-            <figcaption><b>Someone saved you a seat.</b> Park catch-ups with the same friendly faces, every week.</figcaption>
-          </figure>
-          <figure>
-            <video controls playsinline preload="none" poster="/media/reels/keep-the-chat.jpg" width="720" height="1280"><source src="/media/reels/keep-the-chat.mp4" type="video/mp4" />Your browser can't play this video.</video>
-            <figcaption><b>147 messages. Still no team.</b> Keep the chat for the memes. Plan the game here.</figcaption>
-          </figure>
-          <figure>
-            <video controls playsinline preload="none" poster="/media/reels/lunchtime-table-tennis.jpg" width="720" height="1280"><source src="/media/reels/lunchtime-table-tennis.mp4" type="video/mp4" />Your browser can't play this video.</video>
-            <figcaption><b>Doubles at 12:30?</b> Lunchtime table tennis with the office crew, sorted.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="reasons" id="features" aria-labelledby="reasons-h">
-      <div class="wrap">
-        <div class="head" style="margin-bottom:0">
-          <span class="kick">Features</span>
-          <h2 id="reasons-h">Three things your group chat can't do</h2>
-          <p>Real screens from the app.</p>
-        </div>
-        <ul class="rs">
-          <li><div class="txt"><h3>✅ See who's really coming</h3><p>Everyone taps In, Maybe or Out. A real count, a waitlist when it's full, and one tap nudges the quiet ones.</p></div><div class="shot"><img src="/media/app/game.jpg" width="390" height="844" loading="lazy" decoding="async" alt="A game page: who's really coming, with In, Maybe and Out" /></div></li>
-          <li><div class="txt"><h3>🔔 Buzz the late ones</h3><p>On game day, see who's here and who's on the way. Buzz anyone who isn't moving yet.</p></div><div class="shot"><img src="/media/app/on-my-way.jpg" width="390" height="844" loading="lazy" decoding="async" alt="On my way: who's here, who's on the way, with a Buzz button" /></div></li>
-          <li><div class="txt"><h3>🙏 Ask the boss, officially</h3><p>Need the OK at home? Pick what you'll offer and send a very formal leave application. The boss answers with one tap.</p></div><div class="shot"><img src="/media/app/leave.jpg" width="390" height="844" loading="lazy" decoding="async" alt="Leave pass: pick what you'll offer, then send to the boss" /></div></li>
+        <ul class="cards">
+          <li><div class="shot"><img src="/media/app/chat.jpg" width="390" height="844" loading="lazy" decoding="async" alt="A crew's chat in Play Onside" /></div>
+            <div class="txt"><h3>💬 Chat</h3><p>A chat for every crew, team or club. Banter stays, and the game never gets buried.</p><a class="more" href="/how/">How it works →</a></div></li>
+          <li><div class="shot"><img src="/media/app/game.jpg" width="390" height="844" loading="lazy" decoding="async" alt="A game card: everyone taps In, Maybe or Out" /></div>
+            <div class="txt"><h3>📅 Plan</h3><p>Post the game. Everyone taps In, Maybe or Out, and you see 11/11 before Saturday.</p><a class="more" href="/how/#features">Planning a game →</a></div></li>
+          <li><div class="shot"><img src="/media/app/play-chess.jpg" width="748" height="1656" loading="lazy" decoding="async" alt="Chess in the chat" /></div>
+            <div class="txt"><h3>🎮 Play</h3><p>Chess, hand cricket and more, right in the chat. Take on another crew in Crew vs Crew.</p><a class="more" href="/play/">See all the games →</a></div></li>
         </ul>
       </div>
     </section>
-
-    <section class="forall" id="forall" aria-labelledby="forall-h">
+    <section class="clubband" aria-labelledby="clubband-h">
       <div class="wrap">
-        <div class="head" style="margin-bottom:0">
-          <span class="kick">Who it's for</span>
-          <h2 id="forall-h">For your team, your gym buddy, your class and your park crew</h2>
+        <div>
+          <h2 id="clubband-h">Run your whole club in one app</h2>
+          <p>Teams, announcements, season fees and club money, the club shop and coaching. Free while we grow.</p>
+          <ul><li>Fees &amp; money</li><li>Club shop</li><li>Coaching</li><li>Printable flyers</li></ul>
         </div>
-        <ul class="fa">
-          <li><div class="em">🏏⚽🏸</div><h3>Team sports</h3><p>Cricket, football, badminton, tennis, table tennis, golf and bowling. Plan the game, pick the team, split the ground fee, and head to the pub after.</p></li>
-          <li><div class="em">🏋️🏃🧘</div><h3>Gym, running and yoga</h3><p>Find a buddy near you or plan a group session. Pick 1 buddy or a whole run club, and say what to bring.</p></li>
-          <li><div class="em">🎓</div><h3>Coaches and trainers</h3><p>Open your class to everyone nearby. People sign up straight away, and you see who's coming. Free to list: in the app, Me → Become a coach.</p></li>
-          <li><div class="em">👋☕🌳</div><h3>Social meet-ups</h3><p>Not here to compete? Meet the same friendly faces every week: a park catch-up, a walk and talk, coffee or a BBQ. No levels, no scores. Someone saves you a seat.</p></li>
-        </ul>
+        <a class="go" href="/clubs/">For clubs →</a>
       </div>
     </section>
-
-    <section class="clubs" id="clubs" aria-labelledby="clubs-h">
-      <style>
-        section.clubs { background: var(--chalk); border-bottom: 3px solid var(--navy); padding: 56px 0; }
-        .clubs .kick { color: var(--turf); }
-        .clubs .head h2 { font-size: clamp(34px, 4.4vw, 54px); text-wrap: balance; }
-        .clubs .head p { max-width: 640px; }
-        .clubs .cgrid { display: block; margin-top: 24px; }
-        .clubs .cl { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; } @media (max-width: 960px) { .clubs .cl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-        .clubs .cl li { background: var(--paper); border: 2px solid var(--navy); box-shadow: 5px 5px 0 var(--navy); border-radius: 18px; padding: 18px; min-width: 0; }
-        .clubs .cl h3 { margin: 0 0 6px; font-size: 19px; color: var(--navy); }
-        .clubs .cl p { margin: 0; color: var(--muted); line-height: 1.5; font-size: 15px; }
-        .clubs .cphones { min-width: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
-        .clubs .cphones .ph { margin: 0; border: 3px solid var(--navy); border-radius: 22px; overflow: hidden; box-shadow: 6px 6px 0 var(--navy); background: var(--paper); }
-        .clubs .cphones img { display: block; width: 100%; height: auto; }
-        .clubs .cphones .cap { font-size: 12.5px; font-weight: 700; color: var(--navy); padding: 8px 10px; border-top: 2px solid var(--navy); text-align: center; }
-        .clubs .cta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 24px; }
-        .clubs .cta a.watch { display: inline-flex; align-items: center; gap: 8px; background: var(--turf); color: #fff; font-weight: 800; text-decoration: none; padding: 14px 20px; border-radius: 14px; border: 2px solid var(--navy); box-shadow: 4px 4px 0 var(--navy); }
-        .clubs .cta span { color: var(--muted); font-size: 15px; }
-        .clubs .note { margin-top: 14px; color: var(--muted); font-size: 14px; }
-        @media (max-width: 960px) { .clubs .cgrid { grid-template-columns: 1fr; } }
-        @media (max-width: 560px) { .clubs .cl { grid-template-columns: 1fr; } .clubs .cphones { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } .clubs .cphones .cap { font-size: 11px; padding: 6px; } section.clubs { padding: 40px 0; } }
-      </style>
+    <section class="trust" aria-labelledby="trust-h">
       <div class="wrap">
-        <div class="head" style="margin-bottom:0">
-          <span class="kick">New · For clubs</span>
-          <h2 id="clubs-h">Run your whole club in one app</h2>
-          <p>Every team, the committee, the season fees, the club shop and the coaching, in one place. No more spreadsheet, no more chasing, no more 200-message group chat.</p>
-        </div>
-        <div class="cgrid">
-          <ul class="cl">
-            <li><h3>📣 Announcements</h3><p>Only the committee posts, so club news never gets buried. Add a poll for training night or the AGM date.</p></li>
-            <li><h3>🏏 All your teams</h3><p>1st XI, 2nds, the social side, any sport. Members join a team straight away, and past seasons stay on record.</p></li>
-            <li><h3>🧑‍💼 Committee</h3><p>President, Secretary, Treasurer, Captain. Everyone can see who looks after what.</p></li>
-            <li><h3>💵 Season fees &amp; money</h3><p>Tick who's paid and remind the rest. See money in, out and left, and share a PDF report with your club logo before the meeting.</p></li>
-            <li><h3>🎒 Club gear</h3><p>Kit bag, scorebook, scoring iPad: everyone can see who has it. "I've got it" is one tap.</p></li>
-            <li><h3>🛍️ Club shop <small style="font-size:12px;background:var(--turf);color:#fff;border-radius:999px;padding:2px 8px;vertical-align:middle">New</small></h3><p>List the kit, players order with size and name on the back, and the supplier list builds itself. One tap tells everyone it's ready.</p></li>
-            <li><h3>🧑‍🏫 Coaching <small style="font-size:12px;background:var(--turf);color:#fff;border-radius:999px;padding:2px 8px;vertical-align:middle">New</small></h3><p>Tips in the chat, training plans, effort stars and badges, and private one-to-one notes.</p></li>
-            <li><h3>💬 Share it anywhere</h3><p>Send an announcement or the money report to WhatsApp or email. Got a club website? Show your upcoming games on it with a free key: <a href="/developers/">Developers</a>.</p></li>
-          </ul>
-          <div class="cphones">
-            <div class="ph"><img src="/media/app/club.jpg" width="780" height="1688" decoding="async" alt="A club page: announcements, three teams and an invite button" /><div class="cap">Teams &amp; news</div></div>
-            <div class="ph"><img src="/media/app/club-gear.jpg" width="780" height="1688" decoding="async" alt="The committee with titles, club money and who has the club gear" /><div class="cap">Committee &amp; gear</div></div>
-            <div class="ph"><img src="/media/app/club-money.jpg" width="780" height="1688" decoding="async" alt="Club money: money in, out and left, and the season fee with who hasn't paid yet" /><div class="cap">Fees &amp; money</div></div>
-            <div class="ph"><img src="/media/app/club-shop.jpg" width="780" height="1688" decoding="async" alt="The club shop: kit with prices and sizes, taking orders until Friday" /><div class="cap">Club shop</div></div>
-          </div>
-        </div>
-        <div class="cta">
-          <a class="watch" href="https://youtu.be/CwkR3nnVlTg" target="_blank" rel="noopener">▶ Watch the club tour</a>
-          <span>Free for clubs. In the app: Circles → Start a club.</span>
-        </div>
-        <p class="note">Play Onside only tracks money. It never takes or moves it: fees are still paid through PlayHQ, cash or bank transfer. Accounts are for adults only; junior teams run through parents and coaches.</p>
+        <h2 id="trust-h">Built for crews, not feeds</h2>
+        <p class="sub">Made in Sydney by a weekend cricketer.</p>
+        <ul><li>🚫 No feeds or follower counts</li><li>🔒 Your details stay yours</li><li>💵 We never touch your money</li></ul>
+        <a class="read" href="/about/">Our story →</a>
       </div>
     </section>
-
-    <section class="story" id="story" aria-labelledby="story-h">
-      <style>
-        section.story { background: var(--navy); color: var(--chalk); }
-        .story .head h2 { color: var(--chalk); }
-        .story .head p { color: #C9D2DF; max-width: 760px; }
-        .story .eyebrow { display:inline-block; font-size:13px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:#FFD166; margin-bottom:10px; }
-        .story .sgrid { list-style:none; margin:28px 0 0; padding:0; display:grid; gap:16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); align-items:start; }
-        .story .sgrid li { background: var(--navy-soft); border-radius:20px; padding:24px; }
-        .story .sgrid h3 { margin:0 0 8px; font-size:22px; color:#fff; }
-        .story .sgrid p { margin:0; color:#C9D2DF; line-height:1.55; }
-        .story .promise { list-style:none; margin:12px 0 0; padding:0; display:grid; gap:8px; }
-        .story .promise li { background:none; padding:0 0 0 28px; position:relative; border-radius:0; color:#DDE4EE; line-height:1.45; }
-        .story .promise li::before { content:"✓"; position:absolute; left:0; color:#5FD38D; font-weight:800; }
-        .story .sign { margin-top:24px; color:#C9D2DF; font-size:15px; }
-      </style>
-      <div class="wrap">
-        <div class="head" style="margin-bottom:0">
-          <span class="eyebrow">Our story</span>
-          <h2 id="story-h">We kept the group chat. We just gave it a game plan.</h2>
-          <p>Play Onside started on a Sydney cricket ground. Every week the game message got buried under birthday wishes and memes. Eleven said they were in, seven turned up, and the captain spent Friday night counting thumbs. So we built the chat we wanted for our own team.</p>
-        </div>
-        <ul class="sgrid">
-          <li>
-            <h3>💬 Chat, plan, play, in one place</h3>
-            <p>Your crew's chat with In, Maybe or Out, a real count, a nudge for the quiet ones, and games like chess, hand cricket and Crew vs Crew in between.</p>
-          </li>
-          <li>
-            <h3>🏏 Built for crews, not feeds</h3>
-            <p>No feeds to scroll and no follower counts. Just your crew, your club and your next game: cricket, football, badminton, tennis, table tennis, golf, bowling, gym, running, yoga and social meet-ups.</p>
-          </li>
-          <li class="wide">
-            <h3>🛡️ Your details stay yours</h3>
-            <ul class="promise">
-              <li>We don't sell your information, and there are no targeted ads.</li>
-              <li>We don't track you across other apps or websites.</li>
-              <li>Others see your suburb, never your address. Location is only used when you tap to share it.</li>
-              <li>Stored on servers in Sydney, sent over encrypted connections.</li>
-              <li>Made for players who turn up. Block or report anyone in one tap.</li>
-              <li>Delete your account any time, right in the app.</li>
-            </ul>
-          </li>
-        </ul>
-        <p class="sign">Made in Sydney by Virtuous Solutions Pty Ltd. Questions? <a href="mailto:playonsideapp@gmail.com" style="color:#FFD166">playonsideapp@gmail.com</a> · Read our <a href="/privacy/" style="color:#FFD166">privacy policy</a>.</p>
-      </div>
-    </section>
-
     <section id="get" aria-labelledby="launch-h">
       <div class="wrap launch">
         <div class="head" style="margin-bottom:0">
@@ -806,220 +607,6 @@
         </div>
       </div>
     </section>
-
-
-    <details class="explore" id="explore">
-      <summary>
-        <span class="wrap"><span class="ex-t"><span class="kick">More to explore</span><b>Pick your sport, try the demos, grab a club flyer</b><span class="ex-sub">Every sport · game day · real app screens · new this season · pick a time · the debrief · flyers</span></span><span class="ex-btn">Show more <i>⌄</i></span></span>
-      </summary>
-    <section class="sportsx"><div class="wrap">
-        <div class="sportpick">
-          <h3 id="sports-h">Pick a sport to see how it works</h3>
-          <div class="switch" role="group" aria-label="Choose a sport" id="switch"></div>
-        <div class="stage">
-          <div class="pitch" id="pitch" aria-hidden="true"></div>
-          <div>
-            <h3 id="sport-title"></h3>
-            <p class="eg" id="sport-eg"></p>
-            <div class="who" id="sport-who"></div>
-          </div>
-        </div>
-        </div>
-    </div></section>
-    <section class="trygd" aria-labelledby="trygd-h">
-      <div class="wrap">
-        <div class="gdgrid">
-        <div class="head">
-          <span class="kick">More to explore · have a go</span>
-          <h2 id="trygd-h">Try game day</h2>
-          <p>Press play and watch Sunday nets come together, minute by minute.</p>
-          <ul class="gdpoints"><li>30-minute check-in goes to everyone</li><li>See who's here, on the way or running late</li><li>Know who can't make it before you start</li></ul>
-        </div>
-        <article class="gameday" aria-label="Try it: game day for Sunday nets">
-        <div class="gd-head">
-          <div>
-            <h2>Sunday nets</h2>
-            <p class="ground">Beauchamp Oval, 9:00 am</p>
-          </div>
-          <div class="clock" id="clock" aria-live="polite">60 min</div>
-        </div>
-        <div class="gd-body">
-          <div class="map">
-            <svg viewBox="0 0 300 260" role="img" aria-label="Map of players heading to the ground">
-              <rect width="300" height="260" fill="#EAF2EA"/>
-              <path d="M0 70 H300 M0 196 H300 M70 0 V260 M232 0 V260" stroke="#FFFFFF" stroke-width="9"/>
-              <path d="M0 70 H300 M0 196 H300 M70 0 V260 M232 0 V260" stroke="#D5E0D6" stroke-width="1"/>
-              <ellipse cx="152" cy="133" rx="60" ry="50" fill="#2E7D4F" stroke="#F5F7F2" stroke-width="2.5" stroke-dasharray="4 3"/>
-              <rect x="146" y="113" width="12" height="40" rx="2" fill="#D9C79C"/>
-              <g id="dots"></g>
-            </svg>
-            <div class="checkin" id="checkin">30-minute check-in sent to everyone</div>
-          </div>
-          <ul class="players" id="players"></ul>
-        </div>
-        <div class="gd-foot">
-          <div class="gd-controls">
-            <button class="play" id="play" type="button"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg><span>Play game day</span></button>
-            <input type="range" id="time" min="-60" max="0" step="1" value="-60" aria-label="Minutes before the start" />
-          </div>
-          <div class="gd-summary"><span class="count" id="count"></span><span class="hint" id="hint">Drag the slider or press play</span></div>
-        </div>
-      </article>
-        </div>
-      </div>
-    </section>
-
-
-
-    <section class="screens" aria-labelledby="screens-h">
-      <div class="wrap">
-        <div class="head">
-          <h2 id="screens-h">See the real app</h2>
-          <p>Real screens from Play Onside, here on game day for a cricket circle. Every sport works the same way.</p>
-        </div>
-      </div>
-      <div class="phones" tabindex="0" aria-label="App screens, scroll sideways">
-        <figure><img src="/media/app/home.jpg" width="390" height="844" loading="lazy" decoding="async" alt="Home: next up, a T20 today, 11 of 11 in, with check-in buttons" /><figcaption><b>Next up</b> Who's in, the weather, and check-in when it's close.</figcaption></figure>
-        <figure><img src="/media/app/game.jpg" width="390" height="844" loading="lazy" decoding="async" alt="The game page: date, ground booked, directions, forecast and who's really coming" /><figcaption><b>Game day</b> Directions, forecast, and who's really coming.</figcaption></figure>
-        <figure><img src="/media/app/on-my-way.jpg" width="390" height="844" loading="lazy" decoding="async" alt="On my way: who's here, who's on the way and how far, with a Buzz button for each late player" /><figcaption><b>On my way</b> See who's close, and buzz the ones who aren't.</figcaption></figure>
-        <figure><img src="/media/app/team-field.jpg" width="390" height="844" loading="lazy" decoding="async" alt="The team sheet: batting order and a cricket field with each fielder's spot" /><figcaption><b>The team</b> Batting order and the field, from the captain.</figcaption></figure>
-        <figure><img src="/media/app/after.jpg" width="390" height="844" loading="lazy" decoding="async" alt="After the game: who's keen and votes for the pub" /><figcaption><b>After the game</b> Who's keen, and where to.</figcaption></figure>
-        <figure><img src="/media/app/chat.jpg" width="390" height="844" loading="lazy" decoding="async" alt="The circle chat with the team sheet and after-game cards" /><figcaption><b>Your circle</b> Chat, polls, games and the team, together.</figcaption></figure>
-        <figure><img src="/media/app/games.jpg" width="390" height="844" loading="lazy" decoding="async" alt="Your games: waiting on you, today, and the week ahead" /><figcaption><b>Your games</b> Everything coming up, across every circle.</figcaption></figure>
-        <figure><img src="/media/app/stats.jpg" width="390" height="844" loading="lazy" decoding="async" alt="Your stats and badges" /><figcaption><b>Your record</b> Games, turning up, and badges.</figcaption></figure>
-        <figure><img src="/media/app/available.jpg" width="390" height="844" loading="lazy" decoding="async" alt="Who's available: a grid of players and weekends, with a cross for each day someone is away" /><figcaption><b>Who's available</b> The season's away dates, without the spreadsheet.</figcaption></figure>
-        <figure><img src="/media/app/fees.jpg" width="390" height="844" loading="lazy" decoding="async" alt="Match fees: the captain ticks who has paid, 2 of 4 paid" /><figcaption><b>Who's paid</b> Tick off match fees. The money stays between you.</figcaption></figure>
-        <figure><img src="/media/app/shot-guides.jpg" width="390" height="844" loading="lazy" decoding="async" alt="Shot guides: a cover drive played too late, edged and caught at 2nd slip, with a tip to fix it" /><figcaption><b>Shot guides</b> Pick a shot and your timing. See what went wrong.</figcaption></figure>
-      </div>
-    </section>
-
-    <section class="new" aria-labelledby="new-h">
-      <div class="wrap">
-        <div class="head">
-          <span class="new-eyebrow">Just landed</span>
-          <h2 id="new-h">New this season</h2>
-          <p>Built from how real clubs run today: WhatsApp groups, a season spreadsheet and a lot of chasing. New features arrive on Android first, with iPhone soon after.</p>
-        </div>
-        <ul class="newgrid">
-          <li class="nf big">
-            <div class="txt">
-              <h3>"5 mins away bro."<br>Sure.</h3>
-              <p><b style="color:#F5F7F2">On my way + Buzz.</b> Players who choose to share show up on a live map on game day, with how far away they are. The captain can buzz anyone who isn't here yet.</p>
-              <div class="buzzes" aria-hidden="true"><span>Raj · ~7 min</span><span>Tom · 10 min late</span><span class="b">🔔 Buzz</span></div>
-              <span class="tag">Sharing only when you tap "I'm on my way", and only with players in that game</span>
-            </div>
-            <div class="shot"><img src="/media/app/on-my-way.jpg" width="390" height="844" loading="lazy" decoding="async" alt="On my way: who's here, who's on the way and how far, with a Buzz button for each late player" /></div>
-          </li>
-          <li class="nf">
-            <div class="shot" style="--y:.2"><img src="/media/app/available.jpg" width="390" height="844" loading="lazy" decoding="async" alt="Who's available: players and weekends, with a cross for each day someone is away" /></div>
-            <div class="txt"><h3>✈️ Away dates</h3><p>Mark the weekends you can't play, once. The captain sees who's away while planning, and you won't get nudged for those days.</p></div>
-          </li>
-          <li class="nf">
-            <div class="shot" style="--y:.615"><img src="/media/app/fees.jpg" width="390" height="844" loading="lazy" decoding="async" alt="Match fees: the captain ticks who has paid" /></div>
-            <div class="txt"><h3>💵 Who's paid</h3><p>Tick off match fees game by game. Play Onside never handles money: post how to pay in the chat.</p></div>
-          </li>
-          <li class="nf">
-            <div class="shot" style="--y:.05"><img src="/media/app/fees.jpg" width="390" height="844" loading="lazy" decoding="async" alt="A game page with the forecast and an Add to calendar button" /></div>
-            <div class="txt"><h3>📅 Add to calendar</h3><p>One tap puts the game in your phone's calendar, ground and all.</p></div>
-          </li>
-          <li class="nf">
-            <div class="shot" style="--y:.33"><img src="/media/app/shot-guides.jpg" width="390" height="844" loading="lazy" decoding="async" alt="Shot guides: a cover drive played too late, edged and caught at 2nd slip" /></div>
-            <div class="txt"><h3>🏏 Shot guides</h3><p>Pick a shot and your timing. See where the ball goes, and how to fix it. Cricket and tennis to start.</p></div>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section aria-labelledby="boards-h">
-      <div class="wrap">
-        <div class="head">
-          <h2 id="boards-h">Group chats say yes. Play Onside shows up.</h2>
-          <p>Everything between "who's in?" and the start of the game, in one place. Have a go.</p>
-        </div>
-        <div class="boards">
-          <article class="board" aria-labelledby="vote-h">
-            <div class="when">During the week</div>
-            <h3 id="vote-h">Pick a time</h3>
-            <p class="say">The circle votes, and the time with the most players wins.</p>
-            <div class="votes" id="votes" role="group" aria-label="Vote for a time"></div>
-            <p class="result" id="vote-result" aria-live="polite"></p>
-          </article>
-          <article class="board split" aria-labelledby="split-h">
-            <div class="when">Once it's booked</div>
-            <h3 id="split-h">Ground booked</h3>
-            <p class="say">Ravi booked the ground. Work out the share, add it to the game, and everyone sees it before they say in.</p>
-            <label><span>Ground hire <b id="hire-out">$120</b></span><input type="range" id="hire" min="40" max="400" step="10" value="120" /></label>
-            <label><span>Players <b id="heads-out">8</b></span><input type="range" id="heads" min="2" max="22" step="1" value="8" /></label>
-            <div class="each" aria-live="polite"><strong id="each">$15</strong><span id="each-note">each · ✅ booked by Ravi</span></div>
-          </article>
-          <article class="board wide" aria-labelledby="poke-h">
-            <div class="when">Before the game</div>
-            <h3 id="poke-h">Nudge the quiet ones</h3>
-            <p class="say">Still on maybe, or haven't answered? One tap nudges them all.</p>
-            <ul class="quiet-list" id="quiet"></ul>
-            <button type="button" class="poke" id="nudge-all" style="align-self:flex-start;padding:10px 18px;font-size:16px">Nudge all 3</button>
-            <p class="result" id="poke-result" aria-live="polite"></p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="pub" aria-labelledby="pub-h">
-      <div class="wrap">
-        <h2 class="neon" id="pub-h">The debrief</h2>
-        <p class="pub-lead">Game's done. Pick where you're heading, crown player of the match, and hand out the duck of the day.</p>
-        <div class="chalkboard">
-          <div class="slate">
-            <h3>Where to after?</h3>
-            <p class="note">Tap to vote. Most ticks wins.</p>
-            <div id="venues" role="group" aria-label="Vote for where to go after the game"></div>
-            <p class="pub-result" id="venue-result" aria-live="polite"></p>
-          </div>
-          <div class="slate">
-            <h3>Player of the match</h3>
-            <p class="note">Who starred today?</p>
-            <div id="potd" role="group" aria-label="Vote for player of the day"></div>
-            <p class="pub-result" id="potd-result" aria-live="polite"></p>
-          </div>
-          <div class="slate">
-            <h3>Duck of the day</h3>
-            <p class="note">All in good fun: the howler of the day.</p>
-            <div id="duck" role="group" aria-label="Vote for duck of the day"></div>
-            <p class="pub-result" id="duck-result" aria-live="polite"></p>
-          </div>
-        </div>
-        <p class="pub-foot">Enjoy it responsibly.</p>
-      </div>
-    </section>
-
-
-    <section class="flyers" aria-labelledby="flyers-h">
-      <div class="wrap flyer-band">
-        <div class="flyer-copy">
-          <div class="kicker">For your club</div>
-          <h2 id="flyers-h">Pin one up in the clubhouse</h2>
-          <p>Free A4 flyers, ready to print. Hand them out at the nets, stick one on the noticeboard, or send the PDF to your club's group. The QR code takes players straight here.</p>
-          <ul class="flyer-points">
-            <li>Real app screens, nothing mocked up</li>
-            <li>QR code straight to playonsideapp.com</li>
-          </ul>
-        </div>
-        <div class="flyer-row">
-          <figure class="flyer f1">
-            <a href="/media/flyers/Play-Onside-Flyer-2-page.pdf" aria-label="Download the 2-page handout (PDF)"><img src="/media/flyers/flyer-p1.jpg" width="794" height="1123" loading="lazy" decoding="async" alt="Play Onside flyer front page: Know who's really coming" /></a>
-            <figcaption><b>2-page handout</b><span>Front and back · 0.8 MB</span><a class="dl" href="/media/flyers/Play-Onside-Flyer-2-page.pdf" download>Download PDF</a></figcaption>
-          </figure>
-          <figure class="flyer f2">
-            <a href="/media/flyers/Play-Onside-Flyer-4-page.pdf" aria-label="Download the 4-page flyer (PDF)"><img src="/media/flyers/flyer-p2.jpg" width="794" height="1123" loading="lazy" decoding="async" alt="Play Onside flyer: from who's in to the first ball" /></a>
-            <figcaption><b>4-page flyer</b><span>Plus pages for captains and players · 1.4 MB</span><a class="dl" href="/media/flyers/Play-Onside-Flyer-4-page.pdf" download>Download PDF</a></figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-
-
-    </details>
   </main>
 
   <footer class="site">
@@ -1028,260 +615,13 @@
       <span><a href="/help/">Help</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/delete-account/">Delete account</a> · <a href="/advertise/">Advertise</a> · <a href="/developers/">Developers</a> · <a href="mailto:playonsideapp@gmail.com">playonsideapp@gmail.com</a></span>
     </div>
   </footer>
-
   <script>
   (() => {
-    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    // Pause the ticker while it's off screen, so scrolling stays smooth.
+    const to = { "#play": "/play/", "#watch": "/play/#watch", "#features": "/how/#features", "#forall": "/how/#forall", "#explore": "/how/#explore", "#sports-h": "/how/#explore", "#clubs": "/clubs/", "#story": "/about/" };
+    if (to[location.hash]) location.replace(to[location.hash]);
     const tick = document.querySelector('.ticker');
     if (tick && 'IntersectionObserver' in window) new IntersectionObserver(([e]) => tick.classList.toggle('paused', !e.isIntersecting)).observe(tick);
-    const $ = (id) => document.getElementById(id);
-    const GROUND = { x: 152, y: 133 };
-    const COLORS = { here: '#2E7D4F', way: '#2E7D4F', late: '#E2A11B', out: '#B3261E', quiet: '#8A94A6' };
-
-    // Minutes are relative to the start (-60 = an hour before). Check-in opens 30 minutes
-    // before; players tap On my way, Running late or I'm here (no location tracking).
-    const players = [
-      { id: 'amit',  name: 'Amit',  ini: 'AS', way: -28, here: -12, spot: [138, 120] },
-      { id: 'ravi',  name: 'Ravi',  ini: 'RS', way: -24, here: -4,  spot: [166, 124] },
-      { id: 'james', name: 'James', ini: 'JL', late: -14, lateMins: 10, spot: [140, 148] },
-      { id: 'tom',   name: 'Tom',   ini: 'TM', quiet: true, spot: [168, 146] },
-      { id: 'sam',   name: 'Sam',   ini: 'SA', out: true, why: 'Sore shoulder' },
-    ];
-
-    function state(p, t) {
-      if (p.out) return { s: 'out', label: "Can't make it", detail: p.why };
-      if (p.here !== undefined && t >= p.here) return { s: 'here', label: 'Here', detail: "Tapped I'm here" };
-      if (p.way !== undefined && t >= p.way) return { s: 'way', label: 'On the way', detail: 'Tapped On my way' };
-      if (p.late !== undefined && t >= p.late) return { s: 'late', label: 'Running late', detail: `About ${p.lateMins} min late` };
-      if (t >= -30) return { s: 'quiet', label: 'In', detail: p.quiet ? 'Said in on Thursday. No check-in yet' : 'Got the check-in reminder' };
-      return { s: 'quiet', label: 'In', detail: 'Said in this week' };
-    }
-
-    const list = $('players'), dots = $('dots');
-    players.forEach((p) => {
-      const li = document.createElement('li');
-      li.innerHTML = `<span class="avatar">${p.ini}</span><div><div class="p-name">${p.name}<span class="status"></span></div><div class="p-detail"></div></div>`;
-      p.li = li; list.appendChild(li);
-      if (!p.out) {
-        const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
-        g.innerHTML = `<circle r="11" stroke="#FFFFFF" stroke-width="2.5"/><text text-anchor="middle" dy="3.6" font-size="9" font-weight="700" fill="#FFFFFF" font-family="Barlow, sans-serif">${p.ini}</text>`;
-        p.dot = g; dots.appendChild(g);
-      }
-    });
-
-    function render() {
-      const t = +$('time').value;
-      $('clock').textContent = t === 0 ? 'Start' : `${-t} min`;
-      $('checkin').classList.toggle('on', t >= -30);
-      let coming = 0, here = 0;
-      players.forEach((p) => {
-        const st = state(p, t);
-        const tag = p.li.querySelector('.status');
-        tag.className = `status s-${st.s}`; tag.textContent = st.label;
-        p.li.querySelector('.p-detail').textContent = st.detail;
-        p.li.querySelector('.avatar').style.background = COLORS[st.s];
-        if (!p.out) coming++;
-        if (st.s === 'here') here++;
-        if (p.dot) {
-          // Only at the ground once they've said they're here.
-          const [sx, sy] = p.spot;
-          p.dot.setAttribute('transform', `translate(${sx} ${sy})`);
-          p.dot.querySelector('circle').setAttribute('fill', COLORS.here);
-          p.dot.style.opacity = st.s === 'here' ? 1 : 0;
-        }
-      });
-      $('count').textContent = `${coming} of ${players.length} coming, ${here} here`;
-    }
-
-    let timer = null;
-    $('time').addEventListener('input', () => { stop(); render(); });
-    function stop() { if (timer) { clearInterval(timer); timer = null; } $('play').querySelector('span').textContent = 'Play game day'; }
-    $('play').addEventListener('click', () => {
-      if (timer) return stop();
-      const r = $('time');
-      if (+r.value >= 0) r.value = -60;
-      $('play').querySelector('span').textContent = 'Pause';
-      $('hint').textContent = 'Watch who checks in';
-      timer = setInterval(() => {
-        r.value = +r.value + 1; render();
-        if (+r.value >= 0) { stop(); $('hint').textContent = 'James is 10 min late and Tom never checked in. Now you know, before the first ball.'; }
-      }, reduce ? 20 : 140);
-    });
-    render();
-
-
-    // ---------- Try-it boards ----------
-    const times = [
-      { label: 'Saturday 2:00 pm', votes: 3 },
-      { label: 'Sunday 9:00 am', votes: 5 },
-      { label: 'Sunday 4:00 pm', votes: 2 },
-    ];
-    let mine = null;
-    const votes = $('votes');
-    function drawVotes() {
-      const total = times.reduce((n, t) => n + t.votes + (mine === t ? 1 : 0), 0);
-      votes.querySelectorAll('.opt').forEach((el, i) => {
-        const t = times[i], n = t.votes + (mine === t ? 1 : 0);
-        el.setAttribute('aria-pressed', String(mine === t));
-        el.querySelector('.n').textContent = `${n} ${n === 1 ? 'vote' : 'votes'}`;
-        el.querySelector('i').style.width = `${Math.round((n / total) * 100)}%`;
-      });
-      const counts = times.map((t) => t.votes + (mine === t ? 1 : 0));
-      const top = Math.max(...counts), leaders = times.filter((_, i) => counts[i] === top);
-      $('vote-result').textContent = !mine ? 'Tap a time to vote.'
-        : leaders.length > 1 ? `It's a tie at ${top}. One more vote decides it.`
-        : `${leaders[0].label} it is, with ${top} players in.`;
-    }
-    times.forEach((t) => {
-      const b = document.createElement('button');
-      b.type = 'button'; b.className = 'opt';
-      b.innerHTML = `<span class="row"><span>${t.label}</span><span class="n"></span></span><span class="bar"><i></i></span>`;
-      b.addEventListener('click', () => { mine = mine === t ? null : t; drawVotes(); });
-      votes.appendChild(b);
-    });
-    drawVotes();
-
-    function drawSplit() {
-      const hire = +$('hire').value, heads = +$('heads').value;
-      $('hire-out').textContent = `$${hire}`; $('heads-out').textContent = heads;
-      const each = hire / heads;
-      $('each').textContent = `$${each % 1 ? each.toFixed(2) : each}`;
-    }
-    $('hire').addEventListener('input', drawSplit); $('heads').addEventListener('input', drawSplit); drawSplit();
-
-    const quiet = [
-      { name: 'Tom', note: 'Said maybe on Thursday', reply: 'In' },
-      { name: 'Aisha', note: "Hasn't answered", reply: 'In' },
-      { name: 'Ben', note: 'No reply since Monday', reply: "Out: can't make it, sorry" },
-    ];
-    quiet.forEach((q) => {
-      const li = document.createElement('li');
-      li.innerHTML = `<span class="who">${q.name}<small>${q.note}</small></span>`;
-      $('quiet').appendChild(li);
-    });
-    $('nudge-all').addEventListener('click', () => {
-      const btn = $('nudge-all');
-      btn.disabled = true; btn.textContent = 'Nudged';
-      [...$('quiet').children].forEach((li, i) => setTimeout(() => {
-        li.classList.add('done'); li.querySelector('small').textContent = quiet[i].reply;
-        if (i === quiet.length - 1) $('poke-result').textContent = 'Everyone has answered. Now you know who\u2019s really coming.';
-      }, reduce ? 0 : 600 * (i + 1)));
-    });
-    $('poke-result').textContent = '3 players haven\u2019t answered.';
-
-
-    // ---------- The debrief ----------
-    const tallySvg = (n) => {
-      let out = '';
-      for (let g = 0; g < Math.floor(n / 5); g++) out += '<svg viewBox="0 0 30 24" aria-hidden="true"><path d="M4 2v20M10 2v20M16 2v20M22 2v20M1 20L27 4" stroke="#F1F0E8" stroke-width="2.4" stroke-linecap="round"/></svg>';
-      const r = n % 5;
-      if (r) out += `<svg viewBox="0 0 ${r * 6 + 2} 24" aria-hidden="true"><path d="${Array.from({ length: r }, (_, i) => `M${4 + i * 6} 2v20`).join('')}" stroke="#F1F0E8" stroke-width="2.4" stroke-linecap="round"/></svg>`;
-      return out;
-    };
-    function chalkVote(boxId, resultId, items, render) {
-      let pick = null;
-      const box = $(boxId);
-      const draw = () => {
-        box.querySelectorAll('.chalk-btn').forEach((b, i) => {
-          const it = items[i], n = it.n + (pick === it ? 1 : 0);
-          b.setAttribute('aria-pressed', String(pick === it));
-          b.querySelector('.tally').innerHTML = tallySvg(n);
-          b.querySelector('.tally').setAttribute('aria-label', `${n} votes`);
-        });
-        const counts = items.map((it) => it.n + (pick === it ? 1 : 0));
-        const top = Math.max(...counts), lead = items.filter((_, i) => counts[i] === top);
-        $(resultId).textContent = pick ? (lead.length > 1 ? 'Dead heat. Someone break the tie!' : render(lead[0])) : '';
-      };
-      items.forEach((it) => {
-        const b = document.createElement('button');
-        b.type = 'button'; b.className = 'chalk-btn';
-        b.innerHTML = `<span>${it.label}${it.star ? ' <span class="star" aria-hidden="true">★</span>' : ''}${it.sub ? `<small>${it.sub}</small>` : ''}</span><span class="tally"></span>`;
-        b.addEventListener('click', () => { pick = pick === it ? null : it; draw(); });
-        box.appendChild(b);
-      });
-      draw();
-    }
-    chalkVote('venues', 'venue-result', [
-      { label: 'The Royal', sub: 'Pub, 5 min walk', n: 4 },
-      { label: 'Chai and Chaat', sub: 'Cafe, next to the oval', n: 3 },
-      { label: 'Spice Route', sub: 'Curry house, 10 min drive', n: 4 },
-    ], (v) => `${v.label} it is. See you there!`);
-    chalkVote('potd', 'potd-result', [
-      { label: 'Amit', sub: '42 off 30 balls', n: 3, star: true },
-      { label: 'Ravi', sub: '3 wickets for 18', n: 3, star: true },
-      { label: 'James', sub: 'Two great catches', n: 1, star: true },
-    ], (p) => `${p.label} is player of the match!`);
-
-    chalkVote('duck', 'duck-result', [
-      { label: 'Tom', sub: 'Out first ball', n: 3 },
-      { label: 'Ben', sub: 'Dropped a sitter', n: 2 },
-      { label: 'Josh', sub: 'Ran himself out', n: 2 },
-    ], (p) => `${p.label} gets the duck. Quack! 🦆`);
-
-    // ---------- Sport switcher ----------
-    const chalk = '#F5F7F2';
-    const S = (w) => `stroke="${chalk}" stroke-width="${w}" fill="none"`;
-    const sports = {
-      Cricket: { cls: '', eg: 'Need one more for Saturday’s T20? Find a player at your level nearby, or a circle looking for one.',
-        who: ['T20 and tennis-ball', 'Nets sessions', 'Club and social'],
-        svg: `<svg viewBox="0 0 320 200"><ellipse cx="160" cy="100" rx="150" ry="92" ${S(3)} stroke-dasharray="6 5"/><ellipse cx="160" cy="100" rx="70" ry="50" ${S(1.5)} opacity=".6"/><rect x="150" y="62" width="20" height="76" fill="#D9C79C"/><path d="M147 70h26M147 130h26" stroke="${chalk}" stroke-width="2"/><g fill="${chalk}"><rect x="155" y="64" width="2" height="6"/><rect x="159" y="64" width="2" height="6"/><rect x="163" y="64" width="2" height="6"/><rect x="155" y="130" width="2" height="6"/><rect x="159" y="130" width="2" height="6"/><rect x="163" y="130" width="2" height="6"/></g><circle cx="205" cy="80" r="5" fill="#B3261E"/></svg>` },
-      Badminton: { cls: 'wood', eg: 'Find a doubles partner at your level for Tuesday night, and see the court cost before you say in.',
-        who: ['Singles and doubles', 'Social hits', 'Leagues'],
-        svg: `<svg viewBox="0 0 320 200"><rect x="40" y="20" width="240" height="160" ${S(3)}/><path d="M40 34h240M40 166h240M160 20v160M112 20v160M208 20v160M60 20v160M260 20v160" ${S(2)}/><path d="M160 14v172" stroke="#14243A" stroke-width="4"/></svg>` },
-      Tennis: { cls: 'clay', eg: 'Looking for a hit after work? Find someone nearby who plays like you.',
-        who: ['Hard and clay courts', 'Singles and doubles', 'Hit and giggle'],
-        svg: `<svg viewBox="0 0 320 200"><rect x="30" y="20" width="260" height="160" ${S(3)}/><path d="M30 40h260M30 160h260M95 40v120M225 40v120M95 100h130" ${S(2)}/><path d="M160 12v176" stroke="#14243A" stroke-width="4"/><circle cx="118" cy="70" r="6" fill="#D7E53B"/></svg>` },
-      Football: { cls: '', eg: 'Five-a-side short a keeper? Fill the gap tonight and see who’s actually on the way.',
-        who: ['Five-a-side', 'Futsal', 'Weekend kickabouts'],
-        svg: `<svg viewBox="0 0 320 200"><rect x="20" y="15" width="280" height="170" ${S(3)}/><path d="M160 15v170" ${S(2)}/><circle cx="160" cy="100" r="28" ${S(2)}/><rect x="20" y="60" width="40" height="80" ${S(2)}/><rect x="260" y="60" width="40" height="80" ${S(2)}/><circle cx="160" cy="100" r="3" fill="${chalk}"/></svg>` },
-      Golf: { cls: '', eg: 'Make up a four for Sunday morning, add the tee time, and skip the endless group chat.',
-        who: ['Nine and eighteen holes', 'Driving range', 'Social fours'],
-        svg: `<svg viewBox="0 0 320 200"><path d="M30 170 C90 150 110 120 150 110 S230 70 270 50" stroke="#5FA373" stroke-width="44" fill="none" stroke-linecap="round"/><ellipse cx="268" cy="50" rx="34" ry="24" fill="#6DB883"/><ellipse cx="120" cy="140" rx="18" ry="9" fill="#E8D9A8"/><path d="M272 50V18" stroke="${chalk}" stroke-width="2.5"/><path d="M272 18l18 7-18 7z" fill="#B3261E"/><circle cx="272" cy="50" r="3" fill="#14243A"/><circle cx="48" cy="166" r="4" fill="${chalk}"/></svg>` },
-      Bowling: { cls: 'lanes', eg: 'Get the crew together for Friday bowling, see who’s coming, and add the lane booking.',
-        who: ['Ten-pin', 'Lawn bowls', 'Leagues'],
-        svg: `<svg viewBox="0 0 320 200"><g fill="#E3C38F"><rect x="40" y="10" width="70" height="180"/><rect x="125" y="10" width="70" height="180"/><rect x="210" y="10" width="70" height="180"/></g><g stroke="#8C6534" stroke-width="2"><path d="M40 10v180M110 10v180M125 10v180M195 10v180M210 10v180M280 10v180"/></g><g fill="${chalk}" stroke="#14243A" stroke-width="1"><circle cx="160" cy="30" r="5"/><circle cx="153" cy="40" r="5"/><circle cx="167" cy="40" r="5"/><circle cx="146" cy="50" r="5"/><circle cx="160" cy="50" r="5"/><circle cx="174" cy="50" r="5"/></g><circle cx="160" cy="160" r="12" fill="#14243A"/></svg>` },
-      'Table tennis': { cls: 'wood', eg: 'Lunchtime doubles at the office table? See who’s in before you head down.',
-        who: ['Singles and doubles', 'Office lunchtime', 'Round robins'],
-        svg: `<svg viewBox="0 0 320 200"><rect x="40" y="40" width="240" height="120" rx="4" fill="#2F6FA8" stroke="${chalk}" stroke-width="3"/><path d="M160 40v120M40 100h240" ${S(2)}/><path d="M160 30v140" stroke="#14243A" stroke-width="4"/><circle cx="110" cy="76" r="6" fill="#F28C18"/></svg>` },
-    };
-    const sw = $('switch');
-    function pick(name) {
-      const s = sports[name];
-      sw.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.textContent === name)));
-      $('pitch').className = `pitch ${s.cls}`;
-      $('pitch').innerHTML = s.svg;
-      $('sport-title').textContent = name;
-      $('sport-eg').textContent = s.eg;
-      $('sport-who').innerHTML = s.who.map((w) => `<span>${w}</span>`).join('');
-    }
-    Object.keys(sports).forEach((name) => {
-      const b = document.createElement('button');
-      b.type = 'button'; b.textContent = name; b.addEventListener('click', () => pick(name));
-      sw.appendChild(b);
-    });
-    pick('Cricket');
-    // The chips at the top change the headline in place: team sports get "Know who's really coming", the rest stay friendly.
-    const HERO = {
-      all: ["Chat. Plan. <em>Play.</em>", "Your crew's chat with the game plan built in. See who's really coming, play chess or hand cricket between messages, and run your whole club in the same app."],
-      team: ["Know who's <em>really</em> coming.", "Find people to play with, plan the game with your circle, and see who's on the way before it starts. No more \"yeah, I'm in\" from someone who never turns up."],
-      fit: ["Find a <em>buddy</em>. Turn up together.", "Someone near you to train with, or a whole run club. Plan the session, say what to bring, and see who's really coming."],
-      social: ["Find your <em>people</em>. Every week.", "A park catch-up, a walk and talk, coffee or a BBQ. The same friendly faces every week. No levels, no scores."],
-    };
-    const heroH = $('hero-h'), heroLead = $('hero-lead');
-    const chips = document.querySelectorAll('.hero-sports a');
-    chips.forEach((a) => a.addEventListener('click', (e) => {
-      e.preventDefault();
-      const was = a.classList.contains('on');
-      chips.forEach((c) => c.classList.remove('on'));
-      if (!was) a.classList.add('on');
-      const mode = was ? 'all' : a.dataset.mode || 'team';
-      if (!was && a.dataset.sport) pick(a.dataset.sport);
-      heroH.style.opacity = heroLead.style.opacity = '0';
-      setTimeout(() => { heroH.innerHTML = HERO[mode][0]; heroLead.textContent = HERO[mode][1]; heroH.style.opacity = heroLead.style.opacity = '1'; }, 200);
-    }));
   })();
   </script>
-  <div class="getbar" role="complementary" aria-label="Get the app"><a href="https://apps.apple.com/app/play-onside/id6830015365" rel="noopener"><small>Download on the</small>App Store</a><a href="https://play.google.com/store/apps/details?id=com.playonsideapp.app" rel="noopener"><small>Get it on</small>Google Play</a></div>
 </body>
 </html>
